@@ -5,8 +5,16 @@
     <link>https://biblio.actitude.org/</link>
     <description>Veille BIBLIO : concept « propriete-usage »</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:50:00 +0000</lastBuildDate>
     <atom:link href="https://biblio.actitude.org/feeds/propriete-usage.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Conférence à l&apos;Académie des sciences d&apos;outre-mer `` La création de communs fonciers au Sénégal et en Côte d&apos;Ivoire, Étude de leur apparition et de leur légalisation &apos;&apos;</title>
+      <link>https://biblio.actitude.org/fiches/77b347c2.html</link>
+      <guid isPermaLink="true">https://biblio.actitude.org/fiches/77b347c2.html</guid>
+      <pubDate>Sun, 06 Dec 2026 16:24:00 +0000</pubDate>
+      <description>Élodie Duhamel présente une étude de cas sur l&apos;émergence contemporaine de communs fonciers au Sénégal et en Côte d&apos;Ivoire. Le document analyse comment, face à l&apos;échec dual des systèmes coutumier et étatique, des communautés d&apos;usagers ont créé des régimes fonciers collectifs spécifiquement dédiés à la gestion de ressources essentielles à leur subsistance. Ces communs sont définis juridiquement comme un régime reconnaissant à une collectivité identifiée un droit exclusif de gestion territorialisée, qui exclut par définition tout droit de disposition marchande. L&apos;auteure examine quatre études de </description>
+      <category>HAL — communs fonciers</category>
+    </item>
     <item>
       <title>The United Nations Declaration on the rights of peasants and other people working in rural areas</title>
       <link>https://biblio.actitude.org/fiches/21b48d3a.html</link>
@@ -251,14 +259,6 @@ Le processus s&apos;inscrit dans un cadre juridique où l&apos;accès à la prod
       <description>Ce document, publié par l&apos;Articulation de mulheres de La Via Campesina pour la région Afrique australe et orientale (LVC SEAf), livre une analyse intersectionnelle de la violence contre les femmes paysannes. Il part du constat que les femmes paysannes subissent une violence spécifique résultant de l&apos;intersection entre leur condition de femmes (oppression patriarcale) et de paysannes (exploitation capitaliste, néolibérale et néocoloniale).
 
 Un pilier majeur du document est l&apos;accès à la terre et aux ressources de production. Le texte dénonce l&apos;absence quasi-totale de titularisation foncière aux </description>
-      <category>La Vía Campesina — publications (WP REST)</category>
-    </item>
-    <item>
-      <title>Tanzania landgrabs SW 03</title>
-      <link>https://biblio.actitude.org/fiches/8532edfe.html</link>
-      <guid isPermaLink="true">https://biblio.actitude.org/fiches/8532edfe.html</guid>
-      <pubDate>Mon, 27 Jul 2026 11:06:00 +0000</pubDate>
-      <description>La Tanzanie est devenue, depuis 2008, un site stratégique d&apos;accaparement foncier destiné à l&apos;agriculture commerciale d&apos;exportation. Le gouvernement a successivement mis en place trois programmes majeurs (Kilimo Kwanza, SAGCOT, Big Results Now) censés moderniser l&apos;agriculture, créer des emplois et assurer la sécurité alimentaire — promesses systématiquement déçues. Le cas paradigmatique de Kilombero Plantation Limited illustre ce fiasco : malgré les centaines de millions d&apos;investissements, l&apos;entreprise s&apos;est effondrée, laissant derrière elle des terres confisquées et des paysans affectés. Plutô</description>
       <category>La Vía Campesina — publications (WP REST)</category>
     </item>
   </channel>

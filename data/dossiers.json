@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:53:50Z",
+ "generated_at": "2026-12-06T16:50:42Z",
  "total_dossiers": 10,
  "dossiers": [
   {
@@ -427,7 +427,7 @@
    "slug": "zad-defense-de-territoires",
    "titre": "ZAD & défense de territoires",
    "chapo": "Occuper pour défendre : ZAD, luttes contre les grands projets inutiles, résistances à l'artificialisation. Des récits de territoires habités contre l'aménagement, et ce qu'ils inventent en commun.",
-   "doc_count": 66,
+   "doc_count": 67,
    "docs": [
     "02b2b6df",
     "4bc13839",
@@ -446,6 +446,7 @@
     "c3c028c4",
     "10c92b7a",
     "40e17ce3",
+    "cc104ef1",
     "ec46400e",
     "c97fba28",
     "b30d5689",
@@ -678,6 +679,16 @@
      "score": 7,
      "weight": 5,
      "source": "MST Brésil — biblioteca (WP REST API)",
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "cc104ef1",
+     "title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "occupation"
      ]
@@ -5127,7 +5138,7 @@
    "slug": "communs-fonciers-histoire",
    "titre": "Communs fonciers : une histoire",
    "chapo": "Communaux, biens communaux, terres collectives : une longue histoire des régimes fonciers partagés, de leur enclosure et de leurs résurgences. Pour penser les communs autrement qu'en nostalgie.",
-   "doc_count": 115,
+   "doc_count": 117,
    "docs": [
     "572794b2",
     "9a0dea36",
@@ -5157,6 +5168,7 @@
     "e0c37afa",
     "8ee3f263",
     "de8665e3",
+    "cc104ef1",
     "d3f34151",
     "41d7bd6e",
     "c28e65f0",
@@ -5197,37 +5209,38 @@
     "510c2d69",
     "f9be42fe",
     "fc9728a8",
-    "7b89d6d1",
+    "77b347c2",
     "d7fd21ca",
     "961e54e4",
     "8f2fc293",
-    "0f2af602",
+    "7b89d6d1",
     "1c8437cd",
     "dd858578",
     "cb28e79a",
-    "17491f6d",
+    "0f2af602",
     "d53c0a12",
     "9f16b851",
     "41df6222",
-    "e153738e",
+    "17491f6d",
     "61797131",
     "8156629f",
     "f8d54f16",
-    "5f5dadd2",
+    "e153738e",
     "ce08b5a4",
     "5a26bb5f",
-    "97c3bbb4",
+    "5f5dadd2",
     "4ac23f59",
     "c9921379",
-    "0b22d51b",
+    "97c3bbb4",
     "782b7ee8",
     "942d2c31",
-    "a4ef416a",
+    "0b22d51b",
     "0f194683",
-    "cd72524b",
+    "a4ef416a",
     "1c2349e3",
-    "236b68bc",
+    "cd72524b",
     "e51441e4",
+    "236b68bc",
     "710bd16d",
     "c8067272",
     "ccc2eaba",
@@ -5574,6 +5587,16 @@
       "communs fonciers",
       "terres collectives",
       "terres communales"
+     ]
+    },
+    {
+     "id": "cc104ef1",
+     "title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "enclosure"
      ]
     },
     {
@@ -6033,14 +6056,15 @@
      ]
     },
     {
-     "id": "7b89d6d1",
-     "title": "Communs fonciers pour des villes inclusives",
-     "score": 8,
-     "weight": 9,
+     "id": "77b347c2",
+     "title": "Conférence à l'Académie des sciences d'outre-mer `` La création de communs fonciers au Sénégal et en Côte d'Ivoire, Étude de leur apparition et de leur légalisation ''",
+     "score": 9,
+     "weight": 10,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives"
+      "terres collectives",
+      "enclosure"
      ]
     },
     {
@@ -6079,15 +6103,14 @@
      ]
     },
     {
-     "id": "0f2af602",
-     "title": "Le tailleur et l'ambiguïté de ses modèles : une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
+     "id": "7b89d6d1",
+     "title": "Communs fonciers pour des villes inclusives",
      "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "communaux",
       "communs fonciers",
-      "commons"
+      "terres collectives"
      ]
     },
     {
@@ -6126,12 +6149,13 @@
      ]
     },
     {
-     "id": "17491f6d",
-     "title": "Habitat et devenir des communs fonciers",
+     "id": "0f2af602",
+     "title": "Le tailleur et l'ambiguïté de ses modèles : une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
      "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
+      "communaux",
       "communs fonciers",
       "commons"
      ]
@@ -6169,16 +6193,14 @@
      ]
     },
     {
-     "id": "e153738e",
-     "title": "La section de commune : un `` commun '' pour l'alimentation durable, RDR, n°12-2022, étude 35",
+     "id": "17491f6d",
+     "title": "Habitat et devenir des communs fonciers",
      "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "communaux",
-      "biens communaux",
       "communs fonciers",
-      "terres collectives"
+      "commons"
      ]
     },
     {
@@ -6215,12 +6237,14 @@
      ]
     },
     {
-     "id": "5f5dadd2",
-     "title": "Communs fonciers pour l'habitat dans les Suds",
-     "score": 9,
-     "weight": 8,
+     "id": "e153738e",
+     "title": "La section de commune : un `` commun '' pour l'alimentation durable, RDR, n°12-2022, étude 35",
+     "score": 8,
+     "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
+      "communaux",
+      "biens communaux",
       "communs fonciers",
       "terres collectives"
      ]
@@ -6247,16 +6271,14 @@
      ]
     },
     {
-     "id": "97c3bbb4",
-     "title": "Le community land ownership écossais : un État partenaire des communs ?",
-     "score": 8,
+     "id": "5f5dadd2",
+     "title": "Communs fonciers pour l'habitat dans les Suds",
+     "score": 9,
      "weight": 8,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives",
-      "terres communales",
-      "commons"
+      "terres collectives"
      ]
     },
     {
@@ -6281,14 +6303,16 @@
      ]
     },
     {
-     "id": "0b22d51b",
-     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
-     "score": 9,
-     "weight": 7,
+     "id": "97c3bbb4",
+     "title": "Le community land ownership écossais : un État partenaire des communs ?",
+     "score": 8,
+     "weight": 8,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives"
+      "terres collectives",
+      "terres communales",
+      "commons"
      ]
     },
     {
@@ -6313,15 +6337,14 @@
      ]
     },
     {
-     "id": "a4ef416a",
-     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
-     "score": 6,
+     "id": "0b22d51b",
+     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
+     "score": 9,
      "weight": 7,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives",
-      "terres communales"
+      "terres collectives"
      ]
     },
     {
@@ -6336,14 +6359,15 @@
      ]
     },
     {
-     "id": "cd72524b",
-     "title": "Un bien commun amazighe face à l’urbanisation et à la mondialisation : le cas de la Targa de Tiznit",
-     "score": 8,
-     "weight": 4,
+     "id": "a4ef416a",
+     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
+     "score": 6,
+     "weight": 7,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives"
+      "terres collectives",
+      "terres communales"
      ]
     },
     {
@@ -6358,15 +6382,14 @@
      ]
     },
     {
-     "id": "236b68bc",
-     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "id": "cd72524b",
+     "title": "Un bien commun amazighe face à l’urbanisation et à la mondialisation : le cas de la Targa de Tiznit",
      "score": 8,
-     "weight": 3,
+     "weight": 4,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives",
-      "terres communales"
+      "terres collectives"
      ]
     },
     {
@@ -6376,6 +6399,18 @@
      "weight": 4,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
+      "terres collectives",
+      "terres communales"
+     ]
+    },
+    {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "communs fonciers",
       "terres collectives",
       "terres communales"
      ]
@@ -6797,7 +6832,7 @@
    "slug": "paysanneries-agroecologie",
    "titre": "Paysanneries & agroécologie politique",
    "chapo": "Les mondes paysans comme acteurs politiques : agricultures vivrières, savoirs paysans, agroécologie comme projet de société, souveraineté alimentaire. Loin de l'agro-industrie et du folklore rural.",
-   "doc_count": 547,
+   "doc_count": 548,
    "docs": [
     "39441dfc",
     "0c22b8ba",
@@ -6856,7 +6891,7 @@
     "9f9feb74",
     "9e8c8fc5",
     "b8a9d650",
-    "46327ff6",
+    "cc104ef1",
     "5d79cac8",
     "2a87f34f",
     "10c49746",
@@ -6866,7 +6901,7 @@
     "814cb4ca",
     "88bfc0cb",
     "cede62b7",
-    "5399ce07",
+    "46327ff6",
     "a78347a3",
     "19fc8f6b",
     "38ce6806",
@@ -6874,20 +6909,20 @@
     "7f6bdc89",
     "be945e68",
     "772d3d06",
+    "5399ce07",
     "217fb88d",
     "b0610e2b",
     "568f8778",
     "ca2a5541",
     "5a759db6",
     "c9142931",
-    "e41de87d",
     "684ffd64",
     "14662b8d",
     "9da13ea1",
     "09bc2eef",
     "d89a50ee",
     "14e0c2aa",
-    "e9dcfa72",
+    "e41de87d",
     "2a6a8489",
     "38fdc6a7",
     "950381ec",
@@ -6895,7 +6930,7 @@
     "961e54e4",
     "ec32d5cd",
     "3d9a76fb",
-    "077224d1",
+    "e9dcfa72",
     "d7fd21ca",
     "e51441e4",
     "53b33470",
@@ -6903,7 +6938,7 @@
     "54f18780",
     "5ce178c6",
     "ba64641a",
-    "250ad5aa",
+    "077224d1",
     "ded7eaa1",
     "cc218f22",
     "effef8cb",
@@ -6911,6 +6946,7 @@
     "af8b18a5",
     "9f1055f3",
     "b4712d32",
+    "250ad5aa",
     "e0c37afa",
     "0ab0211d",
     "eea43d6c",
@@ -8116,15 +8152,15 @@
      ]
     },
     {
-     "id": "46327ff6",
-     "title": "Systèmes d'acteurs, freins et voies d'accès à la terre : l'agriculture locale martiniquaise, entre cadre foncier formel et pratiques socio-spatiales",
-     "score": 8,
-     "weight": 6,
+     "id": "cc104ef1",
+     "title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+     "score": 6,
+     "weight": 7,
      "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "paysannerie",
       "agriculture vivrière",
-      "souveraineté alimentaire"
+      "agriculture paysanne"
      ]
     },
     {
@@ -8247,14 +8283,15 @@
      ]
     },
     {
-     "id": "5399ce07",
-     "title": "Paysannerie et résilience en milieu rural : Dynamiques d'accès aux ressources naturelles et gestion communautaire des tensions dans la région de Ségou au Mali.",
-     "score": 6,
+     "id": "46327ff6",
+     "title": "Systèmes d'acteurs, freins et voies d'accès à la terre : l'agriculture locale martiniquaise, entre cadre foncier formel et pratiques socio-spatiales",
+     "score": 8,
      "weight": 6,
      "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "paysannerie",
-      "agriculture vivrière"
+      "agriculture vivrière",
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -8347,6 +8384,17 @@
      ]
     },
     {
+     "id": "5399ce07",
+     "title": "Paysannerie et résilience en milieu rural : Dynamiques d'accès aux ressources naturelles et gestion communautaire des tensions dans la région de Ségou au Mali.",
+     "score": 6,
+     "weight": 6,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "paysannerie",
+      "agriculture vivrière"
+     ]
+    },
+    {
      "id": "217fb88d",
      "title": "Soberanía alimentaria y otras soberanías: el valor de los bienes comunes",
      "score": 9,
@@ -8423,17 +8471,6 @@
       "agroecolog",
       "souveraineté alimentaire",
       "food sovereignty"
-     ]
-    },
-    {
-     "id": "e41de87d",
-     "title": "La femme de ménage face aux inégalités socio-foncières à l'ouest de la Côte d'Ivoire : le défi de l'autosuffisance alimentaire contrarié par les pratiques foncières endogènes",
-     "score": 9,
-     "weight": 4,
-     "source": "HAL — paysannerie / agriculture vivrière",
-     "matched_on": [
-      "paysannerie",
-      "agriculture vivrière"
      ]
     },
     {
@@ -8518,10 +8555,10 @@
      ]
     },
     {
-     "id": "e9dcfa72",
-     "title": "France : Guadeloupe : Grande-Terre : Petit-Canal : Petite paysannerie de la section Campêche",
-     "score": 8,
-     "weight": 3,
+     "id": "e41de87d",
+     "title": "La femme de ménage face aux inégalités socio-foncières à l'ouest de la Côte d'Ivoire : le défi de l'autosuffisance alimentaire contrarié par les pratiques foncières endogènes",
+     "score": 9,
+     "weight": 4,
      "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "paysannerie",
@@ -8624,8 +8661,8 @@
      ]
     },
     {
-     "id": "077224d1",
-     "title": "Fallait que j' vinsse : paysannerie créée par Plébins aux Ambassadeurs [illustration Faria]",
+     "id": "e9dcfa72",
+     "title": "France : Guadeloupe : Grande-Terre : Petit-Canal : Petite paysannerie de la section Campêche",
      "score": 8,
      "weight": 3,
      "source": "HAL — paysannerie / agriculture vivrière",
@@ -8725,8 +8762,8 @@
      ]
     },
     {
-     "id": "250ad5aa",
-     "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
+     "id": "077224d1",
+     "title": "Fallait que j' vinsse : paysannerie créée par Plébins aux Ambassadeurs [illustration Faria]",
      "score": 8,
      "weight": 3,
      "source": "HAL — paysannerie / agriculture vivrière",
@@ -8818,6 +8855,17 @@
      "score": 8,
      "weight": 5,
      "source": "Infokiosques.net — Paysannerie & ruralité",
+     "matched_on": [
+      "paysannerie",
+      "agriculture vivrière"
+     ]
+    },
+    {
+     "id": "250ad5aa",
+     "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
@@ -18064,7 +18112,7 @@
    "slug": "accaparements-resistances",
    "titre": "Accaparements & résistances",
    "chapo": "L'autre face du foncier : land grabbing, concessions, accaparements au Sud comme au Nord, et les résistances qui s'y opposent. Enquêtes et contre-cartographies.",
-   "doc_count": 284,
+   "doc_count": 286,
    "docs": [
     "28363a4c",
     "4f01fbcb",
@@ -18084,13 +18132,13 @@
     "1e70bd7f",
     "a54f94c8",
     "21b48d3a",
+    "cc104ef1",
     "55db5001",
     "aa5d50ec",
     "83b6390f",
     "a7025fb3",
     "85a0da6c",
     "1ce39b6d",
-    "4f785d36",
     "5eab2b55",
     "44533d13",
     "0ae5dad8",
@@ -18106,6 +18154,7 @@
     "b8b0bfd8",
     "c28e65f0",
     "83e37da3",
+    "4f785d36",
     "d3f34151",
     "f36ccd77",
     "3ab1a62b",
@@ -18113,7 +18162,7 @@
     "e54a1274",
     "cd323239",
     "8d3d14cf",
-    "d647480f",
+    "77b347c2",
     "83eafaac",
     "fcb58745",
     "1d909eda",
@@ -18124,7 +18173,7 @@
     "296bf0fd",
     "7b09b4da",
     "ec46400e",
-    "5f5dadd2",
+    "d647480f",
     "7d4cb4f0",
     "f640d991",
     "3d9a76fb",
@@ -18134,7 +18183,7 @@
     "9e63b27b",
     "e624b425",
     "9da13ea1",
-    "7b89d6d1",
+    "5f5dadd2",
     "961e54e4",
     "f75b67b2",
     "c2ab1111",
@@ -18143,18 +18192,19 @@
     "155e1e25",
     "919f5854",
     "53b33470",
-    "572794b2",
+    "7b89d6d1",
     "e0571d65",
     "cede62b7",
     "f7775b72",
     "d7fd21ca",
     "92a7c4e9",
     "14e0c2aa",
-    "e5341cc9",
+    "572794b2",
     "95ced9d7",
     "e0c37afa",
     "c794c8c2",
     "1f67389c",
+    "e5341cc9",
     "f9be42fe",
     "e1d2158e",
     "1c8437cd",
@@ -18565,6 +18615,17 @@
      ]
     },
     {
+     "id": "cc104ef1",
+     "title": "L'utilisation de l'espace et ses conséquences socioenvironnementales dans le Sénégal intérieur : le poids de l'histoire coloniale et post-coloniale",
+     "score": 6,
+     "weight": 5,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "accaparement",
+      "enclosure"
+     ]
+    },
+    {
      "id": "55db5001",
      "title": "Let Us Feed the World",
      "score": 8,
@@ -18622,16 +18683,6 @@
      "score": 8,
      "weight": 3,
      "source": "Archive.org — Cuba (ES, réforme agraire & coopératives)",
-     "matched_on": [
-      "accaparement"
-     ]
-    },
-    {
-     "id": "4f785d36",
-     "title": "Retrouver les paysans",
-     "score": 6,
-     "weight": 3,
-     "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
       "accaparement"
      ]
@@ -18806,6 +18857,16 @@
      ]
     },
     {
+     "id": "4f785d36",
+     "title": "Retrouver les paysans",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
      "id": "d3f34151",
      "title": "Stop, thief! : the commons, enclosures, and resistance",
      "score": 9,
@@ -18883,12 +18944,13 @@
      ]
     },
     {
-     "id": "d647480f",
-     "title": "Communs « fonciers », communs « informationnels ». Traits communs et différences.",
+     "id": "77b347c2",
+     "title": "Conférence à l'Académie des sciences d'outre-mer `` La création de communs fonciers au Sénégal et en Côte d'Ivoire, Étude de leur apparition et de leur légalisation ''",
      "score": 9,
-     "weight": 3,
+     "weight": 4,
      "source": "HAL — communs fonciers",
      "matched_on": [
+      "accaparement",
       "enclosure"
      ]
     },
@@ -19003,13 +19065,13 @@
      ]
     },
     {
-     "id": "5f5dadd2",
-     "title": "Communs fonciers pour l'habitat dans les Suds",
+     "id": "d647480f",
+     "title": "Communs « fonciers », communs « informationnels ». Traits communs et différences.",
      "score": 9,
      "weight": 3,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "accaparement"
+      "enclosure"
      ]
     },
     {
@@ -19112,9 +19174,9 @@
      ]
     },
     {
-     "id": "7b89d6d1",
-     "title": "Communs fonciers pour des villes inclusives",
-     "score": 8,
+     "id": "5f5dadd2",
+     "title": "Communs fonciers pour l'habitat dans les Suds",
+     "score": 9,
      "weight": 3,
      "source": "HAL — communs fonciers",
      "matched_on": [
@@ -19210,13 +19272,13 @@
      ]
     },
     {
-     "id": "572794b2",
-     "title": "Les communaux en Europe occidentale: approche historique",
+     "id": "7b89d6d1",
+     "title": "Communs fonciers pour des villes inclusives",
      "score": 8,
      "weight": 3,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "enclosure"
+      "accaparement"
      ]
     },
     {
@@ -19285,9 +19347,9 @@
      ]
     },
     {
-     "id": "e5341cc9",
-     "title": "Des communs « fonciers » aux communs informationnels. Traits communs et différences.",
-     "score": 6,
+     "id": "572794b2",
+     "title": "Les communaux en Europe occidentale: approche historique",
+     "score": 8,
      "weight": 3,
      "source": "HAL — communs fonciers",
      "matched_on": [
@@ -19337,6 +19399,16 @@
       "accaparement",
       "land grab",
       "acaparamiento"
+     ]
+    },
+    {
+     "id": "e5341cc9",
+     "title": "Des communs « fonciers » aux communs informationnels. Traits communs et différences.",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "enclosure"
      ]
     },
     {

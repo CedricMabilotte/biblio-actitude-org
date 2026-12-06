@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T02:53:41Z",
-  "total": 2527,
-  "total_docs": 2527,
-  "total_downloaded": 1645,
-  "total_published": 1145,
+  "generated_at": "2026-12-06T16:50:29Z",
+  "total": 2531,
+  "total_docs": 2531,
+  "total_downloaded": 1649,
+  "total_published": 1149,
   "by_lang": {
     "en": 1189,
-    "fr": 436,
+    "fr": 440,
     "es": 311,
     "inconnu": 298,
     "pt": 232,
@@ -20,7 +20,7 @@
   },
   "by_language": {
     "en": 1189,
-    "fr": 436,
+    "fr": 440,
     "es": 311,
     "inconnu": 298,
     "pt": 232,
@@ -48,10 +48,10 @@
     "Archive.org — bienes comunes espagnol (15M/communs)": 40,
     "CrimethInc — zines": 33,
     "Infokiosques.net — Squat (rapport à l'habiter)": 31,
-    "HAL — paysannerie / agriculture vivrière": 27,
+    "HAL — paysannerie / agriculture vivrière": 30,
     "MINAG Cuba — Agricultura Urbana (publications)": 24,
+    "HAL — communs fonciers": 22,
     "Nyéléni — documents finaux": 22,
-    "HAL — communs fonciers": 21,
     "Böll Stiftung — Agriculture & Food (EN topic)": 21,
     "discovery (openalex)": 21,
     "Archive.org — Cuba agriculture agroécologie": 17,
@@ -97,7 +97,7 @@
     "1990s": 14,
     "2000s": 173,
     "2010s": 546,
-    "2020s": 917,
+    "2020s": 921,
     "inconnu": 799
   },
   "by_score": {
@@ -105,16 +105,16 @@
     "1": 255,
     "2": 202,
     "3": 120,
-    "4": 94,
-    "5": 130,
-    "6": 235,
+    "4": 95,
+    "5": 131,
+    "6": 236,
     "7": 173,
     "8": 423,
-    "9": 240,
+    "9": 241,
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2366,
+    "autre": 2370,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -124,17 +124,17 @@
   },
   "by_orientation": {
     "militant": 1284,
-    "academique": 895,
+    "academique": 899,
     "institutionnel": 185,
     "non_renseigne": 163
   },
   "blind_spots": [
-    "Forte dominante militante (50.8%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (50.7%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
   "biais_connus": [
-    "Forte dominante militante (50.8%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (50.7%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
@@ -242,7 +242,7 @@
       "url": "https://api.archives-ouvertes.fr/search/?q=paysannerie+OR+%22agriculture+vivri%C3%A8re%22&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
       "type": "hal",
       "orientation": "academique",
-      "count": 27
+      "count": 30
     },
     {
       "label": "MINAG Cuba — Agricultura Urbana (publications)",
@@ -250,6 +250,13 @@
       "type": "deep_html",
       "orientation": "institutionnel",
       "count": 24
+    },
+    {
+      "label": "HAL — communs fonciers",
+      "url": "https://api.archives-ouvertes.fr/search/?q=communs+fonciers&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
+      "type": "hal",
+      "orientation": "academique",
+      "count": 22
     },
     {
       "label": "Nyéléni — documents finaux",
@@ -263,13 +270,6 @@
       "url": "https://www.boell.de/en/topics/agriculture",
       "type": "deep_html",
       "orientation": "institutionnel",
-      "count": 21
-    },
-    {
-      "label": "HAL — communs fonciers",
-      "url": "https://api.archives-ouvertes.fr/search/?q=communs+fonciers&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
-      "type": "hal",
-      "orientation": "academique",
       "count": 21
     },
     {
@@ -575,9 +575,9 @@
     }
   ],
   "discovery": {
-    "candidats": 7786,
-    "promus": 337,
-    "promus_a_qualifier": 2,
+    "candidats": 8475,
+    "promus": 341,
+    "promus_a_qualifier": 6,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
     "rejetes": 124,
