@@ -3959,8 +3959,8 @@
     "angle_journalistique": "Enquête cadastrale : quelles terres vos villages détenaient collectivement au XIXe siècle, qui les a achetées lors de la désamortización, et pourraient-elles être reprises collectivement aujourd'hui ?"
    },
    "title": "El poder de la propiedad. Élites y desamortización en la España interior (Madrid y Castilla-La Mancha)",
-   "cover": "assets/covers/1ce39b6d.png",
-   "has_cover": false
+   "cover": "covers/1ce39b6d.jpg",
+   "has_cover": true
   },
   "7cf86983": {
    "id": "7cf86983",
@@ -7224,10 +7224,10 @@
     "controverse": "Comment articuler l'antispécisme radical (refus de l'exploitation animale) avec la réalité des paysans occupants qui, dans beaucoup de contextes, élèvent du bétail ? Comment définir une émancipation animale qui ne soit pas imposée du Nord, mais enracinée dans les luttes paysannes du Sud, où l'élevage reste souvent une ressource économique vitale ?",
     "angle_journalistique": "Un reportage sur comment les assentamentos du MST intègrent l'agroécologie et la souveraineté alimentaire, malgré la pression de l'agrobusiness brésilien, et quels sont les succès et les tensions internes face aux inégalités de genre et à la conversion écologique des terres dans ces espaces autogérés."
    },
-   "cover": "assets/covers/88bfc0cb.png",
+   "cover": "covers/88bfc0cb.jpg",
    "download_status": "ok",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "5c12100c": {
    "id": "5c12100c",
@@ -7393,10 +7393,10 @@
     "controverse": "Tension fondamentale entre véganisme mainstream occidental (porté par ONG, style de vie bourgeois, importation de produits) et véganisme populaire brésilien (ancré dans les luttes paysannes, réforme agraire, agroécologie). Débat implicite : le refus de manger animal est-il une importation idéologique ou une réalité culturelle brésilienne ? L'antispécisme n'est-il émancipateur que lié à la réforme agraire populaire ?",
     "angle_journalistique": "Enquête sur le « véganisme populaire » brésilien : comment le MST et les mouvements paysans sans terre réinventent la lutte contre l'exploitation animale en l'articulant à la réforme agraire et l'agroécologie, face au lobby de l'agrobusiness et au contexte de concentration foncière extrême."
    },
-   "cover": "assets/covers/5c12100c.png",
+   "cover": "covers/5c12100c.jpg",
    "download_status": "ok",
    "archive_url": "http://web.archive.org/web/20260228133757/https://infokiosques.net/IMG/pdf/entretien_avec_une_militante_antispe_bresilienne-2021-cahier-8pa4.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "b4712d32": {
    "id": "b4712d32",
@@ -13283,10 +13283,10 @@
     "en_clair": "Une brochure militante courte sur la paysannerie et ses luttes. Pour diffuser rapidement les idées essentielles sur l'agriculture paysanne et sa résistance à l'agriculture industrielle."
    },
    "title": "On nous appelle les paysans",
-   "cover": "covers/c8d42f2f.png",
+   "cover": "covers/c8d42f2f.jpg",
    "summary": "Petit livret de 8 pages A6 en noir et blanc consacré à la paysannerie. Le format minimal (8 pages) et l'impression économique (NB, cahier) suggèrent une publication militante à diffusion large. Le score initial très élevé (9) indique une forte pertinence pour les thématiques du projet. Il s'agit probablement d'un texte de présentation ou de propagande d'un mouvement paysan, défendant les droits des paysans à la terre et à l'autonomie.",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "f73fab0a": {
    "id": "f73fab0a",
@@ -13704,10 +13704,10 @@
     "controverse": "Tension radicale entre deux stratégies d'opposition aux OGM : une critique systémique (sabotages, fauchages) dénonçant les OGM comme symptôme du contrôle technologique capitaliste du vivant, et une approche 'citoyenniste' cherchant à encadrer les OGM par le marché (étiquetage, traçabilité, responsabilité financière). Le texte argue que cette seconde approche, présentée comme victoire, a finalement normalisé et légitimé la dissémination mondiale des OGM.",
     "angle_journalistique": "Enquêter sur comment l'étiquetage obligatoire des OGM, loué comme victoire écologiste par les Verts européens et les associations de consommateurs, a servi de rideaux de fumée pour que Monsanto et l'agro-industrie généralisent les semences transgéniques, y compris dans les pays qui prétendaient les interdire."
    },
-   "cover": "assets/covers/1c7c962e.png",
+   "cover": "covers/1c7c962e.jpg",
    "archive_url": "http://web.archive.org/web/20220329052338/https://infokiosques.net/IMG/pdf/OGM_fin_de_partie.pdf",
    "download_status": "ok",
-   "has_cover": false
+   "has_cover": true
   },
   "e6ac8fd0": {
    "id": "e6ac8fd0",
@@ -13882,10 +13882,10 @@
     "controverse": "Débat entre la légitimité des destructions militantes de champs OGM (Bové, Riesel) comme forme de résistance et la volonté des chercheurs d'une « liberté » de recherche transgénique. Mais la vraie controverse cachée : les lois d'étiquetage et responsabilité industrielle sont-elles des victoires civiques ou des coups de génie capitaliste pour normaliser les OGM ?",
     "angle_journalistique": "Enquête sur comment les gouvernements européen et brésilien ont progressivement accepté et légalisé les OGM sous couvert de moratoires et de lois d'étiquetage, transformant une résistance affichée en légalisation réelle."
    },
-   "cover": "assets/covers/e6ac8fd0.png",
+   "cover": "covers/e6ac8fd0.jpg",
    "archive_url": "http://web.archive.org/web/20260221173438/https://infokiosques.net/IMG/pdf/fin_de_partie.pdf",
    "download_status": "ok",
-   "has_cover": false
+   "has_cover": true
   },
   "514c1d0e": {
    "id": "514c1d0e",
@@ -14278,14 +14278,14 @@
     "angle_journalistique": "Enquête auprès de résidents d'hébergements d'urgence français pour documenter les violations systématiques des droits garantis par le CASF et de la constitution ; audit comparatif : ce que la loi dit vs. ce qui se passe réellement dans les abris en hiver."
    },
    "title": "Emergency and winter time social housing (April 2021, English version)",
-   "cover": "assets/covers/fa6ceecb.png",
+   "cover": "covers/fa6ceecb.jpg",
    "archive_url": "http://web.archive.org/web/20240719011929/https://www.infokiosques.net/IMG/pdf/Emergency_and_winter_time_social_housing-8p-2021-english-fil.pdf",
    "lang_history": {
     "ancien": "fr",
     "date": "2026-12-05",
     "source": "langdetect sur les citations"
    },
-   "has_cover": false
+   "has_cover": true
   },
   "2c9c4d74": {
    "id": "2c9c4d74",
@@ -14375,9 +14375,9 @@
     "angle_journalistique": "Enquête sur le fossé entre droits légaux à l'hébergement d'urgence et pratiques d'intimidation/violation par les administrations et structures d'accueil (fermetures arbitraires de centres, conditions indignes, faux prétextes administratifs pour justifier les expulsions)."
    },
    "title": "Hébergement d’urgence et hivernal — avril 2021",
-   "cover": "assets/covers/2c9c4d74.png",
+   "cover": "covers/2c9c4d74.jpg",
    "archive_url": "http://web.archive.org/web/20221005231839/https://infokiosques.net/IMG/pdf/hebergement_d_urgence_treve_hivernale-avril2021-cahier.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "de319a22": {
    "id": "de319a22",
@@ -15289,9 +15289,9 @@
     "angle_journalistique": "Enquêter sur la façon dont la Compagnia di San Paolo restructure Turin via ses organismes (Ufficio Pio, SiTi, Mario Boella) : gentrification pour cadres, social housing-contrôle pour pauvres, et parallèlement vidéosurveillance satellitaire (Galileo) et banques de données ADN (HuGef)."
    },
    "title": "Lutte contre les sfratti à Turin",
-   "cover": "assets/covers/76ab1d39.png",
+   "cover": "covers/76ab1d39.jpg",
    "archive_url": "http://web.archive.org/web/20220705120911/https://www.infokiosques.net/IMG/pdf/sfratti-turin-2011-2012-cahier-2.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "a5df1a9d": {
    "id": "a5df1a9d",
@@ -15449,9 +15449,9 @@
     "angle_journalistique": "Enquête : comment des collectifs urbains construisent une capacité de résistance collective face aux expulsions sans passer par la machine judiciaire ? Retour sur les occupations de Corso Novara et Via Lanino comme points d'ancrage politique stable."
    },
    "title": "Lutte contre les sfratti à Turin (version page par page A5)",
-   "cover": "assets/covers/a5df1a9d.png",
+   "cover": "covers/a5df1a9d.jpg",
    "archive_url": "http://web.archive.org/web/20251003014740/https://infokiosques.net/IMG/pdf/sfratti-turin-2011-2012-pageparpageA5-2.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "cfea62d4": {
    "id": "cfea62d4",
@@ -15596,7 +15596,7 @@
     "angle_journalistique": "Comment les organisations de base australiennes ont inventé des tactiques pré-figuratives de défense urbaine collective (occupations, piquets, investissement d'espaces publics) pendant la Dépression, anticipant les luttes urbaines du XXe siècle, et comment les changements de stratégie des partis de gauche ont affaibli ces mouvements."
    },
    "title": "Lock Out The Landlords! Australian Eviction Resistance 1929-1936",
-   "cover": "assets/covers/cfea62d4.png",
+   "cover": "covers/cfea62d4.jpg",
    "archive_url": "http://web.archive.org/web/20251129114229/https://infokiosques.net/IMG/pdf/Lock_Out_The_Landlords-cahier.pdf",
    "title_source": "premiere_page",
    "lang_history": {
@@ -15604,7 +15604,7 @@
     "date": "2026-12-05",
     "source": "langdetect sur les citations"
    },
-   "has_cover": false
+   "has_cover": true
   },
   "2d0a1772": {
    "id": "2d0a1772",
@@ -15838,10 +15838,10 @@
     "angle_journalistique": "Enquête sur le contraste entre la Loi du Retour pour les Juifs et le refus du droit de retour palestinien : comment un même droit de retour territorial est-il conceptualisé différemment selon l'appartenanceéthnique ou religieuse ?"
    },
    "title": "LA COLONISATION DE LA PALESTINE ET SES CONSÉQUENCES",
-   "cover": "assets/covers/d7759e91.png",
+   "cover": "covers/d7759e91.jpg",
    "archive_url": "http://web.archive.org/web/20250811234637/https://www.infokiosques.net/IMG/pdf/la_colonisation_de_la_palestine_et_ses_consequences-18pa4-cahier-juin2024.pdf",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "2c9a5575": {
    "id": "2c9a5575",
@@ -16126,7 +16126,7 @@
     "angle_journalistique": "Comment les luttes autochtones des années 1990 (Bolivie, Équateur, Canada) pour le contrôle des terres se relient-elles aux mouvements contemporains de restitution territoriale et de souveraineté?"
    },
    "title": "500 Years of Indigenous Resistance",
-   "cover": "assets/covers/3fe8867b.png",
+   "cover": "covers/3fe8867b.jpg",
    "archive_url": "http://web.archive.org/web/20260113180554/https://infokiosques.net/IMG/pdf/500_years_of_indigenous_resistance-booklet.pdf",
    "title_source": "premiere_page",
    "lang_history": {
@@ -16134,7 +16134,7 @@
     "date": "2026-12-05",
     "source": "langdetect sur les citations"
    },
-   "has_cover": false
+   "has_cover": true
   },
   "5eb432e1": {
    "id": "5eb432e1",
@@ -16255,9 +16255,9 @@
     "angle_journalistique": "Enquête sur l'écart entre la population réelle des Amériques pré-colombiennes (70-100 millions) et la narration occidentale dominante (10-15 millions), et comment cette correction historiographique refonde le débat politique sur le colonialisme."
    },
    "title": "500 ans de résistance autochtone",
-   "cover": "assets/covers/5eb432e1.png",
+   "cover": "covers/5eb432e1.jpg",
    "archive_url": "http://web.archive.org/web/20260509173204/https://infokiosques.net/IMG/pdf/500_ans_de_resistance_autochtone-pageparpage.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "bd44cc6a": {
    "id": "bd44cc6a",
@@ -16512,10 +16512,10 @@
     "angle_journalistique": "Comment l'État français utilise l'endettement, les subventions et le contrôle économique pour maintenir sa domination sur la Nouvelle-Calédonie au-delà d'une indépendance formelle, reproduisant les mécanismes de la Françafrique."
    },
    "title": "KANAKY NOUVELLE-CALÉDONIE",
-   "cover": "assets/covers/83eafaac.png",
+   "cover": "covers/83eafaac.jpg",
    "archive_url": "http://web.archive.org/web/20251231134805/https://infokiosques.net/IMG/pdf/Kanaky_nouvelle_caledonie-10pA4-cahier-oct2021.pdf",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "e612942d": {
    "id": "e612942d",
@@ -16707,14 +16707,14 @@
     "angle_journalistique": "Enquête approfondie sur la création et le fonctionnement des Fundos Comunitários comme alternative aux mécanismes de financement climatique internationaux qui excluent structurellement les paysans et peuples traditionnels."
    },
    "title": "Atlas da Amazônia Brasileira",
-   "cover": "assets/covers/e612942d.png",
+   "cover": "covers/e612942d.jpg",
    "title_source": "premiere_page",
    "lang_history": {
     "ancien": "de",
     "date": "2026-12-05",
     "source": "langdetect sur les citations"
    },
-   "has_cover": false
+   "has_cover": true
   },
   "32ccb418": {
    "id": "32ccb418",
@@ -16841,9 +16841,9 @@
     "angle_journalistique": "Enquête sur la vague d'accaparement des terres agricoles en Europe : comment l'Allemagne et ses petits paysans font face à la même menace que l'Afrique et l'Asie, et qui en profite vraiment."
    },
    "title": "Bodenatlas 2024",
-   "cover": "assets/covers/32ccb418.png",
+   "cover": "covers/32ccb418.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "0c97a0c5": {
    "id": "0c97a0c5",
@@ -20314,8 +20314,8 @@
     "angle_journalistique": "Enquête sur l'histoire des espaces queer publics à Minneapolis : comment la ville a systématiquement détruit les parcs et bars de cruising (1980s) au nom de la gentrification et de la « santé publique », et ce que cela a coûté aux communautés queer pendant la crise du SIDA."
    },
    "title": "Make The Golf Course A Public Sex Forest!",
-   "cover": "assets/covers/cd8eaa5a.png",
-   "has_cover": false
+   "cover": "covers/cd8eaa5a.jpg",
+   "has_cover": true
   },
   "f9be42fe": {
    "id": "f9be42fe",
@@ -20927,8 +20927,8 @@
     "angle_journalistique": "Comment les communes anarchistes historiques (Paris 1871) ont pensé l'auto-gouvernance territoriale sans État, et quelles leçons les mouvements contemporains d'autonomie locale et d'auto-organisation peuvent-ils en tirer pour construire des alternatives au contrôle étatique ?"
    },
    "title": "Territoriality and Anarchism",
-   "cover": "assets/covers/997d46c9.png",
-   "has_cover": false
+   "cover": "covers/997d46c9.jpg",
+   "has_cover": true
   },
   "8156629f": {
    "id": "8156629f",
@@ -21272,8 +21272,8 @@
     "angle_journalistique": "Enquête sur comment les luttes urbaines pour le droit au logement et à la terre s'entrelacent avec les violences raciales institutionnelles et la criminalisation des minorités mobiles en Europe ; reportage sur les formes concrètes d'auto-organisation horizontale dans les occupations de terre en contexte urbain."
    },
    "title": "Interview with an Anarchist at Dale Farm",
-   "cover": "assets/covers/9f16b851.png",
-   "has_cover": false
+   "cover": "covers/9f16b851.jpg",
+   "has_cover": true
   },
   "de8665e3": {
    "id": "de8665e3",
@@ -21557,8 +21557,8 @@
     "angle_journalistique": ""
    },
    "title": "Why I work on the land",
-   "cover": "assets/covers/dcb30b82.png",
-   "has_cover": false
+   "cover": "covers/dcb30b82.jpg",
+   "has_cover": true
   },
   "597a51e1": {
    "id": "597a51e1",
@@ -23041,8 +23041,8 @@
     "angle_journalistique": "Comment les structures territoriales médiévales (finage, universitat, anteiglesia) pourraient-elles inspirer des expériences contemporaines de communs urbains et ruraux face à la marchandisation et à l'urbanisme capitaliste ?"
    },
    "title": "A Brief Explanation of the Concept of Territory and Its Implications",
-   "cover": "assets/covers/8fed461d.png",
-   "has_cover": false
+   "cover": "covers/8fed461d.jpg",
+   "has_cover": true
   },
   "ebb364a7": {
    "id": "ebb364a7",
@@ -23353,8 +23353,8 @@
     "angle_journalistique": "Enquête : Comment les villes médiévales organisaient-elles vraiment la production et l'échange de manière socialisée, et qu'en savons-nous aujourd'hui pour inspirer les coopératives urbaines et les circuits alimentaires collectifs ?"
    },
    "title": "The Conquest of Bread",
-   "cover": "assets/covers/961e54e4.png",
-   "has_cover": false
+   "cover": "covers/961e54e4.jpg",
+   "has_cover": true
   },
   "fcb58745": {
    "id": "fcb58745",
@@ -23487,8 +23487,8 @@
     "angle_journalistique": "Enquête : quels collectifs contemporains (mouvements sans-terre, Land Back, foncières solidaires, coopératives agricoles) revisitent explicitement le modèle kropotkinien des « villages communistes agricoles et industriels » face aux crises climatiques ?"
    },
    "title": "The Conquest of Bread",
-   "cover": "assets/covers/fcb58745.png",
-   "has_cover": false
+   "cover": "covers/fcb58745.jpg",
+   "has_cover": true
   },
   "e0571d65": {
    "id": "e0571d65",
@@ -23781,8 +23781,8 @@
     "angle_journalistique": "Pourquoi les mouvements coopératifs et paysans ont-ils disparu du paysage politique rural américain, et quels héritages pourraient inspirer une alternative contemporaine à la corporatisation de l'agriculture ?"
    },
    "title": "Orcinus on the Rural Strategy",
-   "cover": "assets/covers/e67b07b8.png",
-   "has_cover": false
+   "cover": "covers/e67b07b8.jpg",
+   "has_cover": true
   },
   "5a759db6": {
    "id": "5a759db6",
@@ -25124,8 +25124,8 @@
     "angle_journalistique": "Enquête comparative sur les trajectoires des villages paysans pendant la révolution de 1917 : qu'est-ce qui distingue ceux qui ont instauré une gestion collective durable de ceux qui ont choisi la destruction ou la recapitalisation individuelle ? Rôle de la conscience politique (anarchiste) du leader dans le choix du modèle collectif."
    },
    "title": "Memories of a Makhnovist Partisan by Ossip Tsebry",
-   "cover": "assets/covers/9405b8a5.png",
-   "has_cover": false
+   "cover": "covers/9405b8a5.jpg",
+   "has_cover": true
   },
   "14f9c4d0": {
    "id": "14f9c4d0",
@@ -25205,7 +25205,7 @@
     "relevance_notes": "Document institutionnel (Banque mondiale) hors du corpus habituel par son positionnement réformiste/économique, mais substantiellement pertinent : traitement documenté et développé des tenures coutumières/communales, avec une position explicite contre leur remplacement forcé par la propriété privée. Valeur de contre-point/référence plutôt que de plaidoyer — cohérent avec d'autres documents Banque mondiale déjà présents dans le corpus."
    },
    "cover": "covers/14f9c4d0.jpg",
-   "has_cover": false
+   "has_cover": true
   },
   "acd4bba6": {
    "id": "acd4bba6",
@@ -26975,8 +26975,8 @@
     "controverse": "Tension entre le modèle établi de la toilette à chasse d'eau (confort moderne, hygiène perçue) et les toilettes sèches (durabilité, efficacité écologique). Le document soulève aussi les barrières juridiques et réglementaires qui freinent l'adoption, notamment en matière de circulation des engrais recyclés.",
     "angle_journalistique": "Comment des communes allemandes font la révolution silencieuse des toilettes sèches et du recyclage des nutriments, face aux barrières légales et aux résistances culturelles, et quels obstacles régulateurs les empêchent encore de se généraliser en Europe ?"
    },
-   "cover": "assets/covers/c877a40d.png",
-   "has_cover": false
+   "cover": "covers/c877a40d.jpg",
+   "has_cover": true
   },
   "0c65d825": {
    "id": "0c65d825",
@@ -27119,8 +27119,8 @@
     "controverse": "Tension fondamentale entre deux visions de la PAC : les organisations agricoles dominantes y voient un soutien à la production marchande et à la stabilité des marchés, tandis que la société civile et les consommateurs attendent une transformation écologique du système de production lui-même. Le rapport constate que cette divergence d'attentes n'a pas été correctement gérée, ce qui explique l'inefficacité réelle des interventions.",
     "angle_journalistique": "Enquête sur le fossé croissant entre les 307 milliards d'euros de budgets PAC affectés à l'environnement et ce qui se réalise effectivement sur le terrain : comment les fonds disparaissent sans transformer les pratiques agricoles?"
    },
-   "cover": "assets/covers/0c65d825.png",
-   "has_cover": false
+   "cover": "covers/0c65d825.jpg",
+   "has_cover": true
   },
   "55d6778b": {
    "id": "55d6778b",
@@ -27837,8 +27837,8 @@
     "controverse": "La tension centrale est implicite : comment concilier l'aspiration individuelle à posséder son logement (valorisée par la politique Thatcher du right-to-buy) avec la nécessité de préserver l'accès collectif et abordable à perpétuité ? Le texte propose un compromis pragmatique (propriété d'usage plutôt que pleine propriété) sans explorer explicitement ses limites ou les résistances qu'il rencontre.",
     "angle_journalistique": "Enquête : Si les Community Land Trusts résolvent théoriquement la crise du logement britannique, pourquoi restent-ils marginaux ? Quels obstacles — financiers, politiques, culturels, institutionnels — freinent leur déploiement à l'échelle nationale ?"
    },
-   "cover": "assets/covers/5bb4d01f.png",
-   "has_cover": false
+   "cover": "covers/5bb4d01f.jpg",
+   "has_cover": true
   },
   "469b3543": {
    "id": "469b3543",
@@ -27939,8 +27939,8 @@
     "controverse": "Le rapport compare quatre modèles organisationnels et rejette l'approche corporate (haute volume) comme incompatible avec la participation résidente. Il favorise au contraire une auto-organisation du Third Sector pour maximiser les bénéfices économiques et sociaux.",
     "angle_journalistique": "Enquête sur le destin des 900 coopératives de logement ontariennes mentionnées en 1973 : combien ont survécu à la financiarisation immobilière contemporaine ?"
    },
-   "cover": "assets/covers/469b3543.png",
-   "has_cover": false
+   "cover": "covers/469b3543.jpg",
+   "has_cover": true
   },
   "1727bccf": {
    "id": "1727bccf",
@@ -28068,8 +28068,8 @@
     "controverse": "Le texte oppose deux stratégies d'accès au logement ouvrier : la coopérative (Tenant Co-operators, Ealing Tenants) versus le logement municipal. Gurney reconnaît que la coopération ne peut pas toucher les plus pauvres (travailleurs occasionnels de Plashet) pour lesquels « il y a de la place pour un logement municipal », mais juge que la coopération doit rester le modèle principal pour les travailleurs stables.",
     "angle_journalistique": "Comment le modèle coopératif anglo-saxon du début du XXe siècle a-t-il échoué ou survécu face à l'étatisation du logement social, et en quoi les community land trusts contemporains reprennent-ils (ou réinventent-ils) cette stratégie défunte ?"
    },
-   "cover": "assets/covers/1727bccf.png",
-   "has_cover": false
+   "cover": "covers/1727bccf.jpg",
+   "has_cover": true
   },
   "6259875f": {
    "id": "6259875f",
@@ -28209,8 +28209,8 @@
     "controverse": "Le document évoque des tensions dans la mise en œuvre : débats prolongés avec les collectivités locales et les prêteurs sur les clauses de section 106 (mortgagee in possession clause) visant à garantir l'abordabilité perpétuelle. Absence de controverse doctrinale apparente ; le rapport est largement promotionnel du modèle CLT.",
     "angle_journalistique": "Comment les Community Land Trusts parviennent-elles à retenir les jeunes familles actives dans les campagnes anglaises en contournant la crise du logement abordable — et quel prix politique cette alternative demande face aux lenders et aux collectivités ?"
    },
-   "cover": "assets/covers/6259875f.png",
-   "has_cover": false
+   "cover": "covers/6259875f.jpg",
+   "has_cover": true
   },
   "c3bb4444": {
    "id": "c3bb4444",
@@ -28365,8 +28365,8 @@
     "controverse": "Le texte n'expose pas de controverse ou tension explicite. Ton optimiste et réformiste, sans interroger les limites du modèle CLT, les critiques radicales de sa capacité à transformer structurellement le régime de propriété foncière capitaliste, ou les résistances politiques rencontrées.",
     "angle_journalistique": "Enquête : pourquoi les Community Land Trusts, très efficaces en Écosse et aux USA pour bloquer la gentrification, restent-elles marginales et institutionnelles en France et Europe du Sud, alors que crise du logement et accaparement foncier s'aggravent ?"
    },
-   "cover": "assets/covers/c3bb4444.png",
-   "has_cover": false
+   "cover": "covers/c3bb4444.jpg",
+   "has_cover": true
   },
   "c62d22bd": {
    "id": "c62d22bd",
@@ -28476,8 +28476,8 @@
     "controverse": "Aucune controverse explicite documentée. Le texte oppose implicitement deux modèles — co-partnership communautaire vs. développement spéculatif individualiste — mais ne formalise pas de débat interne ou de résistance à cette vision.",
     "angle_journalistique": "Enquête historique : comment les coopératives de logement du début du XXe siècle (Hampstead et autres) ont-elles financé l'accès au foncier ? Ont-elles résisté à la marchandisation ultérieure de leurs terrains ? Quels modèles subsistent ou ressurgissent aujourd'hui ?"
    },
-   "cover": "assets/covers/c62d22bd.png",
-   "has_cover": false
+   "cover": "covers/c62d22bd.jpg",
+   "has_cover": true
   },
   "57301398": {
    "id": "57301398",
@@ -28587,8 +28587,8 @@
     "controverse": "Tensión entre laicidad estatal y reconocimiento de derechos específicos de los pueblos de terreiro frente al racismo religioso: el Estado debe ser laico pero también debe proteger y promover las epistemologías y prácticas de las comunidades tradicionales, que incluyen dimensiones espirituales. Asimismo, oposición entre modelos capitalista/socialista tradicionales y la propuesta de 'convivencia integrativa' fundada en cosmologías afrobrasileras.",
     "angle_journalistique": "¿Cómo articulan los pueblos de terreiro sus demandas de soberanía territorial, protección ambiental y derechos políticos frente al avance del conservadurismo y el racismo religioso en Brasil, y qué lecciones ofrecen sus modelos de organización comunitaria para otros movimientos sociales?"
    },
-   "cover": "assets/covers/57301398.png",
-   "has_cover": false
+   "cover": "covers/57301398.jpg",
+   "has_cover": true
   },
   "3b4f90d7": {
    "id": "3b4f90d7",
@@ -28751,8 +28751,8 @@
     "controverse": "Tension centrale entre la revendication de démocratisation de l'accès à la terre (MST) et l'usage systématique de la violence d'État pour maintenir le latifundium. Le document dénonce aussi l'allégeance de la justice au statu quo foncier et l'impunité prolongée : une condamnation du Brésil par la Cour interaméricaine n'intervient qu'en 2024, vingt-quatre ans après le massacre.",
     "angle_journalistique": "Enquête sur la stratégie d'États brésiliens : utiliser systématiquement la police et la criminalisation des luttes pour réprimer les mouvements de réforme agraire, plutôt que de les satisfaire. Le massacre de BR-277 comme cas emblématique d'une violence de 8 ans contre les paysans sans-terre du Paraná."
    },
-   "cover": "assets/covers/3b4f90d7.png",
-   "has_cover": false
+   "cover": "covers/3b4f90d7.jpg",
+   "has_cover": true
   },
   "e5436d2a": {
    "id": "e5436d2a",
@@ -29129,9 +29129,9 @@
     "controverse": "Tension centrale : comment une exploitation autorisée officiellement par l'État du Tocantins pour extraire du charbon de forêts natives perpétue-t-elle parallèlement la réduction de travailleurs à l'esclavage sans intervention préventive ? La contradiction entre légalité formelle (autorisation d'exploitation) et réalité brutale (esclavage moderne) expose un vide de régulation et de responsabilité étatique.",
     "angle_journalistique": "Enquête : 'Au Tocantins, tandis que l'État autorise l'extraction forestière, les grandes exploitations réduisent les ouvriers ruraux en esclavage — qui contrôle réellement cette région ?' Combiner l'audit officiel + témoignages de survivants + analyse des titres fonciers et autorisations."
    },
-   "cover": "assets/covers/fde38caf.png",
+   "cover": "covers/fde38caf.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "a1f23085": {
    "id": "a1f23085",
@@ -29412,8 +29412,8 @@
     "controverse": "Tension entre l'inachèvement de la réforme agraire et les acquis partiels du MST : les enfants reconnaissent les efforts du gouvernement Lula (augmentation des emplois, lutte contre la déforestation) mais critiquent implicitement l'incomplétion de la réforme, les fermetures d'écoles rurales continuant, et la persistance des violences contre les sans-terre malgré le retour du gouvernement de gauche.",
     "angle_journalistique": "14 ans après le retour de Lula au pouvoir, les enfants du mouvement sans-terre brésilien rappellent que la réforme agraire reste inachevée — enquête sur les promesses non tenues et la persistance des camps face aux installations promises."
    },
-   "cover": "assets/covers/ec7cce0f.png",
-   "has_cover": false
+   "cover": "covers/ec7cce0f.jpg",
+   "has_cover": true
   },
   "bdaf5ec0": {
    "id": "bdaf5ec0",
@@ -29569,9 +29569,9 @@
     "controverse": "Le document présente une position critique quasi-totale : l'agronégocio est une arme de dépossession et d'empoisonnement, non réformable. L'implicite débat concerne l'alternative — le texte affirme qu'un « autre chemin de production d'aliments sains est possible » sans détailler les modèles de tenure collective ou les structures institutionnelles.",
     "angle_journalistique": "Enquête sur le circuit des subventions publiques : comment R$ 25,8 milliards de crédits fiscaux octroyés à quatre géants du pesticide en 13 mois se traduit en empoisonnements géolocalisés dans les territoires indigènes et quilombolas."
    },
-   "cover": "assets/covers/bdaf5ec0.png",
+   "cover": "covers/bdaf5ec0.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "9473bead": {
    "id": "9473bead",
@@ -29733,9 +29733,9 @@
     "controverse": "Les autorités justifient les fermetures par la « modernisation » et la « nucléation » censées améliorer la qualité éducative. Le FONEC réplique que cette stratégie est un mensonge : les écoles regroupées restent précaires (trajets de 45 min, absence de services), et la fermeture est intentionnelle, visant à forcer l'exode rural et à libérer les territoires paysans/indigènes.",
     "angle_journalistique": "Enquêter comment la politique scolaire fonctionne comme outil indirect de vide rural et de dépossession territoriale des paysans et peuples indigènes au Brésil : fermer les écoles du champ, c'est programmer la disparition des communautés."
    },
-   "cover": "assets/covers/9473bead.png",
+   "cover": "covers/9473bead.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "9e8328d8": {
    "id": "9e8328d8",
@@ -29894,8 +29894,8 @@
     "controverse": "Le gouvernement fédéral et l'État du Pará refusent de reconnaître et de respecter la réforme agraire ; la magistrature se montre subserviente aux élites latifundiaires et ordonne l'expulsion des familles occupantes ; VALE, principal pouvoir économique régional, ne daigne même pas dialoguer malgré sa responsabilité dans l'escalade des conflits fonciers. Le MST en déduit qu'il n'existe aucun recours institutionnel : seule la lutte populaire directe force les changements.",
     "angle_journalistique": "Enquête sur le rôle de la compagnie minière VALE dans le blocage de la réforme agraire au Pará, et sur le mécanisme d'alliance entre gouvernement, magistrature et grandes corporations pour réprimer les occupations de sans-terre."
    },
-   "cover": "assets/covers/9e8328d8.png",
-   "has_cover": false
+   "cover": "covers/9e8328d8.jpg",
+   "has_cover": true
   },
   "3cd2f9c2": {
    "id": "3cd2f9c2",
@@ -30008,8 +30008,8 @@
     "controverse": "Tension centrale : qui dispose vraiment des terres destinées à la réforme agraire — l'État ou les occupants privés ? La décision affirme catégoriquement le primat de la destinée publique/sociale, mais elle reflète une controverse réelle au Brésil : les détournements, occupations illégales et appropriations privées des parcelles d'assentement.",
     "angle_journalistique": "Enquête sur l'ampleur des occupations illégales de parcelles du Programme National de Réforme Agraire au Brésil : combien de cas similaires, profils des occupants, et efficacité réelle des mécanismes de proteção du INCRA."
    },
-   "cover": "assets/covers/3cd2f9c2.png",
-   "has_cover": false
+   "cover": "covers/3cd2f9c2.jpg",
+   "has_cover": true
   },
   "0d79f5f1": {
    "id": "0d79f5f1",
@@ -30328,9 +30328,9 @@
     "controverse": "La principale controverse concerne la légitimité des « solutions climatiques vertes » : sont-elles réellement une transition écologique ou une reproduction de l'accaparement colonial ? Le manifeste soutient que REDD+, plantations industrielles de carbone, transition énergétique imposée et agriculture de carbone servent à enrichir les corporations du Nord et les investisseurs au détriment des peuples du Sud et de leurs droits territoriaux. La tension opposition se cristallise autour du marché de compensation carbone : peut-on vraiment « compenser » la pollution et l'extraction en permettant aux pollueurs du Nord d'acheter des crédits sur les terres du Sud ?",
     "angle_journalistique": "Enquête d'investigation : qui profite réellement des 9 millions d'hectares capturés pour REDD+ et plantations de carbone ? Reportage sur la « nouvelle appropriation des terres » : comment Bayer, Yara et les Big Tech (Microsoft, Amazon) contrôlent les systèmes alimentaires du Sud via des contrats numériques plutôt que par achat foncier formel."
    },
-   "cover": "assets/covers/44533d13.png",
+   "cover": "covers/44533d13.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "b64d8099": {
    "id": "b64d8099",
@@ -30758,8 +30758,8 @@
     "controverse": "Tension centrale entre inclusion éducative/justice sociale et résistances de classe : une « fraction de l'élite brésilienne » s'oppose systématiquement au PRONERA et au cours de Médecine pour paysans et quilombolas ; la suspension de l'appel à candidatures (Edital 31/2025) a été partiellement annulée judiciairement, révélant une bataille juridique et politique sur le sens de la démocratie et de l'égalité.",
     "angle_journalistique": "Enquêter sur les réseaux institutionnels, politiques et économiques qui s'opposent systématiquement aux initiatives d'inclusion éducative pour les paysans et peuples quilombolas — et comment les tribunaux deviennent des arènes de lutte pour redéfinir qui a droit à l'université publique au Brésil."
    },
-   "cover": "assets/covers/d8fc08d0.png",
-   "has_cover": false
+   "cover": "covers/d8fc08d0.jpg",
+   "has_cover": true
   },
   "418efeb5": {
    "id": "418efeb5",
@@ -31256,8 +31256,8 @@
     "controverse": "Tension implicite non développée : opposition entre le modèle de l'agronegócio (capitalisme agraire, latifundio, destruction écologique) et le projet du MST (réforme agraire, agroécologie, communs fonciers). Le document ne documente pas les débats internes au mouvement ni ses points de friction avec d'autres courants écologistes.",
     "angle_journalistique": "Comment un mouvement de sans-terre construit une narration visuelle et politique de l'écologie face au changement climatique, et pourquoi la réforme agraire est revendiquée comme solution environnementale centrale, pas juste social."
    },
-   "cover": "assets/covers/06ab8397.png",
-   "has_cover": false
+   "cover": "covers/06ab8397.jpg",
+   "has_cover": true
   },
   "7a9b512f": {
    "id": "7a9b512f",
@@ -31419,8 +31419,8 @@
     "controverse": "Tension implicite entre le modèle de l'agronegócio (destructeur) et le projet du MST fondé sur réforme agraire populaire et agroécologie. Pas de débat interne explicite dans le document, mais une opposition frontale entre deux visions du foncier et de la nature.",
     "angle_journalistique": "Comment le MST, 41 ans après sa fondation, articule maintenant luttes foncières et transition écologique via l'agroécologie, et quels modèles alternatifs cherche-t-il à opposer à l'agronegócio ?"
    },
-   "cover": "assets/covers/7a9b512f.png",
-   "has_cover": false
+   "cover": "covers/7a9b512f.jpg",
+   "has_cover": true
   },
   "37eec026": {
    "id": "37eec026",
@@ -31752,8 +31752,8 @@
     "controverse": "Tension entre les promesses du gouvernement Lula de soutenir la Réforme Agraire par l'éducation, et la réalité d'un contingentissement budgétaire strict (2,5 millions/mois en 2025) qui menace la viabilité de 48 projets en cours et 68 projets approuvés. Les mouvements sociaux dénoncent un écart entre la déclaration de priorité politique et l'exécution budgétaire.",
     "angle_journalistique": "Enquête sur le fossé entre les promesses électorales du gouvernement Lula sur la Réforme Agraire brésilienne et les réalités de financement de l'éducation rurale : comment le contingentissement écrase les initiatives pédagogiques dans les zones de réforme agraire malgré l'augmentation annoncée du budget."
    },
-   "cover": "assets/covers/3b4d10ec.png",
-   "has_cover": false
+   "cover": "covers/3b4d10ec.jpg",
+   "has_cover": true
   },
   "9cb9f47b": {
    "id": "9cb9f47b",
@@ -32046,9 +32046,9 @@
     "controverse": "Tension centrale : comment le MST peut-il concilier sa fonction révolutionnaire (redistribution radicale et occupation) avec l'intégration progressive dans les réseaux de production alimentaire urbains et les alliances avec la bourgeoisie progressiste ? Également : comment maintenir la mobilisation radicale face à une majorité parlementaire hostile financée par l'agrobusiness, sous la présidence d'un allié de gauche (Lula) qui doit négocier avec cette même majorité ?",
     "angle_journalistique": "Comment un mouvement de libération des terres devient-il une marque urbaine tendance et un producteur alimentaire intégré, tout en restant révolutionnaire et en risquant quotidiennement l'expulsion par la police ?"
    },
-   "cover": "assets/covers/0a0fa2cf.png",
+   "cover": "covers/0a0fa2cf.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "3ba13a6d": {
    "id": "3ba13a6d",
@@ -32459,8 +32459,8 @@
     "controverse": "Conflit entre la direction du MASP (financée par des ruralistes) qui a tenté de censurer les photographies du MST dans l'exposition « Histórias Brasileiras », et les curatrices Clarissa Diniz et Sandra Benites qui ont mobilisé une résistance collective. Enjeu : qui a le droit d'accéder à la mémoire institutionnelle, et rôle politique des musées dans l'effacement ou la valorisation des luttes paysannes.",
     "angle_journalistique": "Enquête sur le financement des musées d'art contemporain brésilien par les grands propriétaires terriens et ses conséquences sur la censure des luttes paysannes et autochtones comme sujets d'exposition."
    },
-   "cover": "assets/covers/9db8fd72.png",
-   "has_cover": false
+   "cover": "covers/9db8fd72.jpg",
+   "has_cover": true
   },
   "f7775b72": {
    "id": "f7775b72",
@@ -32608,8 +32608,8 @@
     "controverse": "Tension entre extractivisme minier (VALE comme latifundaire minière) et réforme agraire populaire : qui contrôle la terre et les richesses du sous-sol ? Le texte dénonce une injustice sans débat interne—l'appropriation privée des ressources collectives au détriment de la vie paysanne et de la capacité à cultiver dignement.",
     "angle_journalistique": "Reportage sur la stratégie du MST face à l'extractivisme amazonien : comment les luttes foncières se redéfinissent dans les zones minières, et quel rôle institutionnel (ou non) l'INCRA joue-t-il pour arbitrer entre logique minière et réforme agraire ?"
    },
-   "cover": "assets/covers/f7775b72.png",
-   "has_cover": false
+   "cover": "covers/f7775b72.jpg",
+   "has_cover": true
   },
   "b6f4faf4": {
    "id": "b6f4faf4",
@@ -32701,9 +32701,9 @@
     "controverse": "Comment transformer le système alimentaire brésilien dominé par le modèle agro-industriel ? Le dossier oppose une vision écologique et scientifique (biodiversité, agroécosystèmes complexes, compétence technologique naturelle) au modèle extractiviste des grandes corporations.",
     "angle_journalistique": "Enquête sur le rôle de la communauté scientifique brésilienne dans la promotion de l'agroécologie comme réponse écologique et politique à la mainmise de l'agribusiness sur le système alimentaire."
    },
-   "cover": "assets/covers/b6f4faf4.png",
+   "cover": "covers/b6f4faf4.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "70c41706": {
    "id": "70c41706",
@@ -32885,9 +32885,9 @@
     "controverse": "Tension centrale entre un système alimentaire marchandisé (agro-industrie, monocultures) qui produit simultanément famine et obésité, et le droit humain à une alimentation adéquate et saine comme fondement démocratique. Question implicite : comment transformer les rapports de production et de circulation des aliments pour sortir de la marchandisation ?",
     "angle_journalistique": "Enquête sur le rôle du MST, de la FETRAF SUL et d'autres organisations paysannes brésiliennes dans la redéfinition de l'accès à la terre et de la souveraineté alimentaire comme enjeu démocratique central au Brésil post-2000s."
    },
-   "cover": "assets/covers/70c41706.png",
+   "cover": "covers/70c41706.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "d676a13b": {
    "id": "d676a13b",
@@ -33051,9 +33051,9 @@
     "controverse": "Tension entre le droit des sans-terres à manifester pacifiquement pour la réforme agraire et le droit supposé de l'État à maintenir l'ordre public par la force. La Cour tranche que l'interdiction judiciaire d'occuper des bâtiments publics ne justifie jamais le recours à la force meurtrière contre des civils désarmés — un standard qui criminalise implicitement la répression systématique des mouvements paysans.",
     "angle_journalistique": "Comment le Brésil a utilisé la machine judiciaire (justice militaire + archivage systématique) pour étouffer les poursuites contre les policiers ayant tué des sans-terres, et quels autres cas similaires dorment dans les archives nationales sans reconnaissance juridique."
    },
-   "cover": "assets/covers/d676a13b.png",
+   "cover": "covers/d676a13b.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "e7cfb983": {
    "id": "e7cfb983",
@@ -33178,9 +33178,9 @@
     "controverse": "Tension majeure entre le droit à la protestation et à la liberté d'expression (marche agraire pacifique) et l'usage de la force par l'État pour réprimer cette protestation ; en filigrane, reconnaissance implicite que la réforme agraire demeure un enjeu politique non-résolu au Brésil, et que la répression peut être le seul « argument » de l'État face aux demandes légitimes de terre des sans-terre. Aussi : l'inadéquation radicale entre le délai de justice (23 ans) et le délai de la vie humaine des victimes.",
     "angle_journalistique": "Enquête d'impact : 23 ans après un massacre de paysans sans-terre au Brésil, quel est le vrai contenu des « réparations » ordonnées par la justice internationale ? Combien reçoivent réellement les familles ? Comment l'État brésilien a-t-il entravé les enquêtes ? Que reste-t-il du MST en 2024 ?"
    },
-   "cover": "assets/covers/e7cfb983.png",
+   "cover": "covers/e7cfb983.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "95b490c8": {
    "id": "95b490c8",
@@ -33402,8 +33402,8 @@
     "controverse": "Conflit majeur sur l'allocation budgétaire : les signataires dénoncent la promesse non tenue de 20 millions R$ en 2023 et l'insuffisance chronique du budget discrétionnaire (4,6 millions R$ actuels vs. 100 millions R$ revendiqués). Cela bloque l'expansion du PRONERA et risque d'annuler un vaste projet d'alphabétisation de 33 500 assentados du Nordeste. Tension secondaire : absence de structure institutionnelle — la Direction du PRONERA, démantelée par le gouvernement précédent, n'a pas été restaurée, limitant la capacité de gestion.",
     "angle_journalistique": "Enquêter sur les promesses budgétaires non tenues sous Lula pour le PRONERA, les conflits d'allocation entre réforme agraire et autres politiques agricoles, et l'impact réel du sous-financement sur les objectifs d'alphabétisation et de formation agroécologique dans le Nordeste brésilien."
    },
-   "cover": "assets/covers/95b490c8.png",
-   "has_cover": false
+   "cover": "covers/95b490c8.jpg",
+   "has_cover": true
   },
   "466ac7b1": {
    "id": "466ac7b1",
@@ -33643,8 +33643,8 @@
     "controverse": "Le document affiche une posture réactive et dialogale vis-à-vis du MST, mais le fragment ne révèle pas les tensions possibles entre réponses rhétoriques et mise en œuvre concrète, ni les désaccords internes au gouvernement (notamment entre ministères progressistes et conservateurs sur l'agroécologie ou la démarcation des terres).",
     "angle_journalistique": "Enquête : 'Réforme agraire au Brésil 2023 — quand le gouvernement promet de répondre au MST, que font vraiment les ministères ? Les assentados verront-ils du changement ?'"
    },
-   "cover": "assets/covers/78c719f9.png",
-   "has_cover": false
+   "cover": "covers/78c719f9.jpg",
+   "has_cover": true
   },
   "0f70c699": {
    "id": "0f70c699",
@@ -34118,8 +34118,8 @@
     "controverse": "Tensions entre le gouvernement brésilien (qui crée une Commission Parlementaire d'Enquête contre le MST) et le mouvement, qui représente une force de transformation sociale via la réforme agraire agroécologique. La criminalisation institutionnelle des luttes foncières est le nœud du conflit.",
     "angle_journalistique": "Enquêter sur la stratégie brésilienne contemporaine de criminalisation des mouvements de réforme agraire et comment elle contraste avec la légitimité politique que gagne le MST au niveau municipal et dans les actions de sécurité alimentaire."
    },
-   "cover": "assets/covers/c476dd12.png",
-   "has_cover": false
+   "cover": "covers/c476dd12.jpg",
+   "has_cover": true
   },
   "7b1c2ace": {
    "id": "7b1c2ace",
@@ -34247,9 +34247,9 @@
     "controverse": "Le document ne soulève pas de controverse interne, mais se situe dans un contexte implicite tendu : une Commission Parlementaire enquête sur le MST, suggérant des accusations ou critiques politiques contre le mouvement au Brésil. L'Ascema mobilise l'argument environnemental et les ODD pour légitimer et défendre le MST face à une potentielle criminalisation.",
     "angle_journalistique": "Enquêter sur les raisons politiques de cette CPI contre le MST et comment les arguments environnementaux/ODD sont mobilisés pour défendre — ou contrer — les luttes foncières massives au Brésil."
    },
-   "cover": "assets/covers/7b1c2ace.png",
+   "cover": "covers/7b1c2ace.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "09bc2eef": {
    "id": "09bc2eef",
@@ -34417,8 +34417,8 @@
     "controverse": "Le texte expose la tension centrale entre le droit à la terre occupée (demande de transformation des campements en assentamentos permanents) et les ordres d'expulsion (despejo) émis par l'État. Plus largement : la criminalisation des luttes sans-terre comme « bandidos » vs. la revendication de légitimité politique. Également : le rôle de l'agriculture familiale paysanne dans l'alimentation urbaine et le partage inégal de ses fruits.",
     "angle_journalistique": "Enquête sur la génération suivante du MST : comment les enfants nés dans les campements et assentamentos vivent la lutte pour la terre, l'agroécologie et l'école rurale au Brésil contemporain, et comment ils se constituent comme sujets politiques au-delà de la victimisation."
    },
-   "cover": "assets/covers/09bc2eef.png",
-   "has_cover": false
+   "cover": "covers/09bc2eef.jpg",
+   "has_cover": true
   },
   "072566be": {
    "id": "072566be",
@@ -34615,8 +34615,8 @@
     "controverse": "La tension juridico-politique centrale : comment régulariser les terres face à des titres de propriété (même obtenus par fraude documentée depuis 1950) d'un côté, et des occupations séculaires de peuples traditionnels et posseiros de l'autre ? Le document refuse l'impasse des procédures d'expulsion (reintegração de posse) et propose une régularisation collective qui reconnaisse les droits spécifiques de chaque groupe (usucapião, droits territoriaux, réforme agraire) dans un projet unifié.",
     "angle_journalistique": "Enquête : Pourquoi une fraude foncière (grilagem) documentée depuis 1950 dans des rapports gouvernementaux depuis 1993 continue-t-elle de justifier des expulsions judiciaires de paysans et de peuples traditionnels 73 ans après ses débuts ?"
    },
-   "cover": "assets/covers/072566be.png",
-   "has_cover": false
+   "cover": "covers/072566be.jpg",
+   "has_cover": true
   },
   "a83a3021": {
    "id": "a83a3021",
@@ -35296,8 +35296,8 @@
     "controverse": "Le document dénonce un conflit de paradigme : le pouvoir public brésilien traite les occupations comme des 'questions de sécurité publique' (intervention police) tandis que Despejo Zero réclame qu'elles soient traitées comme QUESTIONS DE POLITIQUE PUBLIQUE ET DE DROITS SOCIAUX. La proposition alternative est la création d'une 'Ouvidoria das Cidades' (médiation) plutôt que criminalisation des expulsés.",
     "angle_journalistique": "Enquête sur les féminicides en contexte d'expulsion au Brésil : comment l'absence de politique de logement et la marchandisation de la terre aggravissent la vulnérabilité des femmes, et comment elles s'organisent pour créer des communs urbains et s'auto-protéger."
    },
-   "cover": "assets/covers/43584cf4.png",
-   "has_cover": false
+   "cover": "covers/43584cf4.jpg",
+   "has_cover": true
   },
   "7361abcf": {
    "id": "7361abcf",
@@ -35461,8 +35461,8 @@
     "controverse": "Tension au sein même du mouvement sans-terre : les femmes sont écartées des décisions politiques par les hommes malgré leur travail central (« mulher não entende destas coisas »). Le document documente cette discrimination patriarcale et pose la revendication d'égalité et d'auto-éducation des femmes comme condition du mouvement (« SEM FEMINISMO, NÃO HÁ AGROECOLOGIA »).",
     "angle_journalistique": "Reportage : Comment les femmes du MST brésilien redéfinissent le féminisme paysan par l'auto-organisation, la composition de leurs propres revendications, et l'occupation directe — et comment cela transforme aussi le mouvement plus large vers l'agroécologie."
    },
-   "cover": "assets/covers/7361abcf.png",
-   "has_cover": false
+   "cover": "covers/7361abcf.jpg",
+   "has_cover": true
   },
   "1ef49d91": {
    "id": "1ef49d91",
@@ -35629,8 +35629,8 @@
     "controverse": "La tension majeure est celle entre lutte institutionnelle (négociation avec l'État pour les politiques publiques) et radicalité révolutionnaire (réforme agraire populaire impliquant une redistribution massive des terres, construction du socialisme). Le texte reconnaît la légitimité électorale récente comme opportunité, mais maintient que la puissance vient de l'organisation de masse et de l'occupation directe.",
     "angle_journalistique": "Enquête sur la façon dont les jeunes du MST naviguent entre gains électoraux au Brésil (accès aux politiques publiques) et radicale du programme de réforme agraire populaire : comment la jeunesse paysanne articule-t-elle lutte institutionnelle et confrontation de classe dans le contexte de montée du fascisme en Amérique latine?"
    },
-   "cover": "assets/covers/1ef49d91.png",
-   "has_cover": false
+   "cover": "covers/1ef49d91.jpg",
+   "has_cover": true
   },
   "c0bf3206": {
    "id": "c0bf3206",
@@ -35937,8 +35937,8 @@
     "controverse": "Le document dénonce implicitement une intention politique de déprioritisation drastique : réductions de 99,5% en réforme agraire et 98% en logement social révèlent un tournant délibéré loin des politiques redistributives (gouvernement Bolsonaro). Pas de débat interne, mais un conflit frontal État vs. mouvements sociaux.",
     "angle_journalistique": "Enquête sur l'application réelle de la loi fédérale 14.216/2021 par les tribunaux : quel taux de succès pour les familles qui l'invoquent contre les expulsions ? Où et comment les recours échouent-ils ?"
    },
-   "cover": "assets/covers/17fe98fc.png",
-   "has_cover": false
+   "cover": "covers/17fe98fc.jpg",
+   "has_cover": true
   },
   "7a9e87db": {
    "id": "7a9e87db",
@@ -36075,8 +36075,8 @@
     "controverse": "Tension centrale : dans un contexte de crise systémique (chômage, inflation, faim de masse), comment l'État brésilien laisse-t-il les familles sans logement tout en démantèlement drastique des budgets de réforme agraire et de logement social ? Le document dénonce mais ne propose pas d'alternative institutionnelle explicite (propriété collective formalisée, communs fonciers structurés).",
     "angle_journalistique": "Comment 175+ organisations brésiliennes se coordonnent pour documenter et résister aux expulsions massives en contexte d'austérité budgétaire ? Quel est le lien pratique entre luttes urbaines pour le droit au logement et luttes rurales pour la réforme agraire ?"
    },
-   "cover": "assets/covers/7a9e87db.png",
-   "has_cover": false
+   "cover": "covers/7a9e87db.jpg",
+   "has_cover": true
   },
   "3fd40433": {
    "id": "3fd40433",
@@ -36273,8 +36273,8 @@
     "controverse": "Le document adresse une critique radicale au régime Bolsonaro (post-2018) pour le démantèlement des protections foncières et environnementales, en liant la violence rurale à des structures historiques (classe, racisme, patriarcat). Tension centrale : comment forcer les élus à honorer des promesses constitutionnelles de réforme agraire quand l'impunité des assassins de défenseurs persiste, et face au poids politique de l'agribusiness dans les institutions ?",
     "angle_journalistique": "Enquêter sur le suivi des engagements électoraux signés en 2022 : combien de promesses de démarcation de terras indígenas et réforme agraire ont réellement été tenues ? Quels députés ont voté contre les droits collectifs ? Quel impact du meurtre impuni de Bruno Pereira et Dom Phillips sur la capacité des peuples à se mobiliser pour défendre leurs terres ?"
    },
-   "cover": "assets/covers/3fd40433.png",
-   "has_cover": false
+   "cover": "covers/3fd40433.jpg",
+   "has_cover": true
   },
   "fe8d87a4": {
    "id": "fe8d87a4",
@@ -36408,9 +36408,9 @@
     "controverse": "Tension centrale entre un modèle économique de dépendance au capital international reposant sur la concentration des terres et de l'agro-industrie (transgéniques, pesticides, mineração) versus un projet de souveraineté nationale, alimentaire et foncière passant par la réforme agraire populaire, la démocratisation de l'accès à la terre, et le contrôle territorial par les peuples autochtones, quilombolas et paysans.",
     "angle_journalistique": "Enquête : Deux cents ans après l'indépendance politique, pourquoi le MST brésilien rejette la célébration et revendique une seconde libération fondée sur la redistribution foncière et la souveraineté alimentaire ?"
    },
-   "cover": "assets/covers/fe8d87a4.png",
+   "cover": "covers/fe8d87a4.jpg",
    "title_source": "premiere_page",
-   "has_cover": false
+   "has_cover": true
   },
   "a67a0833": {
    "id": "a67a0833",
@@ -36540,8 +36540,8 @@
     "controverse": "Tension entre le droit légal à la réforme agraire (inscrit dans la loi brésilienne) et le refus pratique des institutions publiques d'accomplir ce mandat, soupçonnées de servir les intérêts des latifundiaires. Les sans-terre sont forcés à l'occupation et à la mobilisation pour que l'État respecte ses propres lois.",
     "angle_journalistique": "Enquête : pourquoi l'INCRA, institution censée distribuer des terres aux paysans, maintient-elle des milliers de familles en attente depuis des décennies, et qui profite de cette paralysie bureaucratique?"
    },
-   "cover": "assets/covers/a67a0833.png",
-   "has_cover": false
+   "cover": "covers/a67a0833.jpg",
+   "has_cover": true
   },
   "ac638fb6": {
    "id": "ac638fb6",
@@ -36688,8 +36688,8 @@
     "controverse": "Loi nº 17.557 de 2022 (PL 277) : tension entre la « régularisation » de la grilagem (occupation frauduleuse légalisée par l'État) et la revendication d'une Réforme Agraire Populaire. Les grileiros et latifundiários cherchent à légaliser leurs occupations ; les sans-terre et mouvements agraires y voient un vol institutionnalisé.",
     "angle_journalistique": "Enquête : Qui a poussé la loi 17.557/PL 277 au Pontal do Paranapanema ? Quels grileiros visait-elle et quels impacts fonciers réels a-t-elle produits sur les sans-terre et la réforme agraire ?"
    },
-   "cover": "assets/covers/ac638fb6.png",
-   "has_cover": false
+   "cover": "covers/ac638fb6.jpg",
+   "has_cover": true
   },
   "8741a8e6": {
    "id": "8741a8e6",
@@ -36867,8 +36867,8 @@
     "controverse": "La Lei 17.557 de 2022 (PL 277) : tentative de régularisation légale des appropriations illégales de terre (grilagem) dans le Pontal — que le manifeste dénonce comme légimaisation du vol foncier.",
     "angle_journalistique": "Enquête sur la Lei 17.557 de 2022 : qui soutient cette régularisation des grileiros au Pontal, comment elle affecte les sans-terre et paysans, et comment le MST/jeunesse s'organisent pour la combattre."
    },
-   "cover": "assets/covers/8741a8e6.png",
-   "has_cover": false
+   "cover": "covers/8741a8e6.jpg",
+   "has_cover": true
   },
   "55b31ba8": {
    "id": "55b31ba8",
@@ -37064,8 +37064,8 @@
     "controverse": "Le texte ne pose pas de désaccord interne entre ses signataires sur les causes ou les solutions. Son antagonisme est externe : unifier contre une alliance État-capital-agronégoce qui, par la violence et l'impunité, consolide la propriété privée de la terre. La tension porte sur les méthodes (occupations vs. réforme légale) mais n'est pas développée ici — plutôt noyée sous l'appel à l'unité.",
     "angle_journalistique": "Enquête sur les réseaux agronégoce-État-milices : qui dirige les massacres dans l'Amazonie légale entre 2016-2021 et comment l'impunité se consolide ? Ou : portrait de la solidarité champ-ville en pratique : comment les citadin·es s'inscrivent dans les luttes de souveraineté alimentaire au Brésil ?"
    },
-   "cover": "assets/covers/55b31ba8.png",
-   "has_cover": false
+   "cover": "covers/55b31ba8.jpg",
+   "has_cover": true
   },
   "ccdea80c": {
    "id": "ccdea80c",
@@ -37375,8 +37375,8 @@
     "controverse": "CDRU vs TD : débat sur le régime de propriété optimal pour la réforme agraire au Brésil. Le MST impose l'inaliénabilité (CDRU) comme protection des paysans contre la spéculation ; le gouvernement Bolsonaro favorise la propriété privée vendable (TD) qui réintroduit la reconcentration foncière. Débat plus large : la terre peut-elle être une marchandise, ou doit-elle rester un patrimoine public/commun ?",
     "angle_journalistique": "Enquête empirique : combien de familles assentadas au Brésil ont reçu un TD au lieu d'une CDRU depuis 2019 ? Parmi elles, combien ont vendu ou hypothéqué leur terre en moins de 5 ans ? La reconcentration foncière dénoncée par le MST est-elle mesurable par les données de l'INCRA ?"
    },
-   "cover": "assets/covers/9c49c870.png",
-   "has_cover": false
+   "cover": "covers/9c49c870.jpg",
+   "has_cover": true
   },
   "40e17ce3": {
    "id": "40e17ce3",
@@ -44015,13 +44015,13 @@
     "controverse": "Tension centrale entre justification de l'acquisition foncière au nom de l'intérêt public (autoroute, développement) et dépossession des droits fonciers des propriétaires locaux sans consentement réel. Les auteurs signalent que le mécanisme favorise les investisseurs (dont étrangers) au détriment des communautés expropriées, remettant en question la légitimité de l'imposition unilatérale.",
     "angle_journalistique": "Enquête sur les expropriations foncières liées aux projets d'infrastructure en Indonésie : combien de petits propriétaires ont perdu leurs terres ? Quel est le montant réel des 'indemnités' imposées ? Quels sont les impacts sociaux et économiques pour les communautés rurales dépossédées ?"
    },
-   "cover": "assets/covers/64dbcc8a.png",
+   "cover": "covers/64dbcc8a.jpg",
    "versions": [],
    "score_final": 4,
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2021-05-21",
-   "has_cover": false
+   "has_cover": true
   },
   "d7fd21ca": {
    "id": "d7fd21ca",
@@ -44924,14 +44924,14 @@
     "controverse": "La tension principale concerne la définition de 'viuda' : faut-il l'entendre au sens strict (femme dont le mari est décédé) ou au sens large (toute femme sans mari, incluant les jamais-mariées) ? Cette divergence terminologique reflète des enjeux d'interprétation juridique et de catégorisation sociale des femmes selon leur statut matrimonial.",
     "angle_journalistique": "Un·e journaliste pourrait explorer comment les précédents historiques d'usufruit et de propriété alternative (fiducies, baux) légitiment aujourd'hui les outils anti-spéculatifs dans les luttes pour les communs urbains et fonciers—mais ce document ne le fait pas."
    },
-   "cover": "assets/covers/18dfaa20.png",
+   "cover": "covers/18dfaa20.jpg",
    "versions": [],
    "score_initial": 5,
    "score_final": 5,
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2022-05-24",
-   "has_cover": false
+   "has_cover": true
   },
   "e0c37afa": {
    "id": "e0c37afa",
@@ -45095,12 +45095,12 @@
     "controverse": "Tension centrale entre deux thèses : (1) la « tragédie des comunes » de Hardin, selon laquelle les propriétés collectives seraient intrinsèquement vouées à la surexploitation ; (2) la thèse d'Ostrom et de la littérature critique, selon laquelle la gestion commune est viable et même souhaitable, et que la vraie « tragédie » est la privatisation capitaliste et l'enclosure. Lloredo montre que le mythe de Hardin a justifié théoriquement la destruction des communs historiques.",
     "angle_journalistique": "Enquête : Quels mouvements latino-américains (ejidos mexicains), boliviens (mingas) et brésiliens (quilombos) continuent aujourd'hui les traditions communales ? Pourquoi Elinor Ostrom a-t-elle relégitimisé les communs après 50 ans de marginalisation académique—et quel est l'impact réel de ce tournant sur les politiques foncières ?"
    },
-   "cover": "assets/covers/e0c37afa.png",
+   "cover": "covers/e0c37afa.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2020-09-28",
-   "has_cover": false
+   "has_cover": true
   },
   "b54759fb": {
    "id": "b54759fb",
@@ -45216,12 +45216,12 @@
     "controverse": "Le texte soulève la tension fondamentale : qui a vraiment initié les occupations et pour quelles raisons ? Est-ce une continuation organique de la lutte de libération ou une instrumentalisation politique ? Comment distinguer le vrai mouvement paysan des manipulations d'État, des oppositions politiques et des pressions impérialistes occidentales qui ont obscurci l'identité du mouvement ?",
     "angle_journalistique": "Enquête : En 2000, les anciens combattants de la guérilla anticoloniale du Zimbabwe ont mené une occupation massive de terres — était-ce la poursuite authentique de la lutte de libération pour les paysans sans terre, ou une stratégie politique d'un gouvernement post-indépendant en crise ?"
    },
-   "cover": "assets/covers/b54759fb.png",
+   "cover": "covers/b54759fb.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2008-05-28",
-   "has_cover": false
+   "has_cover": true
   },
   "79ba213c": {
    "id": "79ba213c",
@@ -45344,12 +45344,12 @@
     "controverse": "Tension centrale entre la rhétorique post-apartheid de libération et la réalité persistante de dépossession spatiale et foncière : les gouvernements urbains construisent des monuments plutôt que d'offrir des solutions durables de logement aux pauvres, et les expulsions massives continuent d'être justifiées par une rhétorique de « best practice » et de « slum eradication ». Question sous-jacente : les universités et institutions peuvent-elles réellement critiquer le pouvoir d'État qui les finance, ou sont-elles complices d'une théologie détachée qui abandonne les marges ?",
     "angle_journalistique": "Enquête sur la rhétorique de « slum eradication » et de « best practice urbaine » utilisée par les gouvernements en Afrique du Sud pour justifier des expulsions massives sans relogement viable, et le rôle des mouvements sociaux urbains comme Abahlali baseMjondolo dans la contestation des politiques néocoloniales de l'espace urbain."
    },
-   "cover": "assets/covers/79ba213c.png",
+   "cover": "covers/79ba213c.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2014-07-31",
-   "has_cover": false
+   "has_cover": true
   },
   "75aa65e7": {
    "id": "75aa65e7",
@@ -45432,7 +45432,7 @@
     "controverse": "Comment les technologies sociales peuvent-elles rester des biens communs face aux risques de privatisation et d'appropriation par les corporations commerciales et les États ? Quel cadre juridico-politique peut protéger le caractère commun de ces technologies dans un contexte de transformation technologique rapide ?",
     "angle_journalistique": "Comment les technologies collaboratives et les logiciels ouverts sont-ils exposés aux risques de privatisation, et quels mécanismes juridiques (licences copyleft, fonds de dotation numériques, régulations publiques) pourraient les protéger comme biens communs ?"
    },
-   "cover": "assets/covers/75aa65e7.png",
+   "cover": "covers/75aa65e7.jpg",
    "versions": [],
    "score_initial": 5,
    "score_final": 5,
@@ -45440,7 +45440,7 @@
    "archive_url": "http://web.archive.org/web/20240906080400/https://iconos.flacsoandes.edu.ec/index.php/iconos/article/download/419/405",
    "doc_date": "2010-05-06",
    "link_checked": "2026-12-05T11:36:25Z",
-   "has_cover": false
+   "has_cover": true
   },
   "0f3318ce": {
    "id": "0f3318ce",
@@ -45541,13 +45541,13 @@
     "controverse": "Tension entre l'idéal de participation directe totale et la réalité : les processus décisionnels collectifs soulèvent inévitablement des conflits d'intérêt et une fatigue participative, pouvant mener à des abandons complets. Faut-il délimiter strictement le champ des décisions collectives pour préserver l'engagement ?",
     "angle_journalistique": "Enquête ethnographique : dans les coopératives d'habitation existantes (Zurich, Barcelona nommées en p.1), comment les résidents gèrent-ils réellement les conflits décisionnels ? Le modèle participatif fonctionne-t-il ou achoppent-ils sur la fatigue démocratique ?"
    },
-   "cover": "assets/covers/0f3318ce.png",
+   "cover": "covers/0f3318ce.jpg",
    "versions": [],
    "link_status": "ok",
    "archive_url": "http://web.archive.org/web/20200311065952/https://link.springer.com/content/pdf/10.1007%2F978-3-030-28014-7_6.pdf",
    "doc_date": "2019-10-14",
    "link_checked": "2026-12-01T20:42:15Z",
-   "has_cover": false
+   "has_cover": true
   },
   "68b460d7": {
    "id": "68b460d7",
@@ -45674,12 +45674,12 @@
     "controverse": "Écart fondamental entre le cadre légal espagnol qui PERMET la cesión de uso et la gestion coopérative pérenne, et la pratique qui élimine quasi systématiquement la coopérative après la construction. Le texte critique cette divergence et impute la responsabilité aux obstacles culturels (préférence pour la propriété), administratifs (manque de régulation) et surtout économiques (détournements frauduleux par gestionnaires et promoteurs).",
     "angle_journalistique": "Enquête : pourquoi en Espagne, alors que la loi l'autorise depuis 1999, les coopératives d'habitation n'ont-elles jamais transitionné vers des modèles de gestion collective anti-spéculative, contrairement aux pays nordiques ? Qui profite du statu quo (propriété privée + liquidation) et qui y perd ?"
    },
-   "cover": "assets/covers/68b460d7.png",
+   "cover": "covers/68b460d7.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2014-09-01",
-   "has_cover": false
+   "has_cover": true
   },
   "6db5a69d": {
    "id": "6db5a69d",
@@ -45826,12 +45826,12 @@
     "controverse": "Le texte évoque implicitement la tension entre oligarchie nationale (propriétaires terriens et capital financier) et mouvements populaires pour l'accès collectif au logement en Uruguay ; mais le document est tronqué et ne développe pas la controverse au-delà de ce contexte politique initial.",
     "angle_journalistique": "Enquête sur les modèles réussis de coopératives d'habitat (Scandinavie, Allemagne, Uruguay) comme alternatives viables à la crise du logement spéculatif, et les conditions politiques/publiques qui les rendent possibles ailleurs."
    },
-   "cover": "assets/covers/6db5a69d.png",
+   "cover": "covers/6db5a69d.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2019-02-19",
-   "has_cover": false
+   "has_cover": true
   },
   "679c85f6": {
    "id": "679c85f6",
@@ -45914,12 +45914,12 @@
     "controverse": "Tension implicite entre les coopératives d'habitation comme modèle « valide » vs. les « malas prácticas » et faillites répétées : comment protéger les sociétaires par la responsabilité limitée sans compromettre la viabilité financière de la coopérative ?",
     "angle_journalistique": "Enquête : À Euskadi, le régime de responsabilité limitée dans les coopératives d'habitation protège-t-il réellement les sociétaires, ou crée-t-il des failles légales qui profitent aux administrateurs défaillants ?"
    },
-   "cover": "assets/covers/679c85f6.png",
+   "cover": "covers/679c85f6.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2020-01-17",
-   "has_cover": false
+   "has_cover": true
   },
   "2601b3fe": {
    "id": "2601b3fe",
@@ -46021,12 +46021,12 @@
     "controverse": "Le texte expose la tension théorique entre deux réponses à la crise environnementale : l'approche néoclassique qui prétend résoudre le problème en 'internalisant les externalités' par le marché (garder la nature dans la logique capitaliste), et les perspectives marxistes/structurales qui refusent cette solution et analysent comment le mode de production détermine l'exploitation de la nature. Le désaccord porte sur la question : faut-il réformer le marché ou le dépasser ?",
     "angle_journalistique": "Comment les mouvements sociaux latino-américains s'emparent-ils du concept de 'bienes comunes naturales' comme arme politique pour résister à l'extractivisme capitaliste et redéfinir qui contrôle réellement la terre, l'eau et les forêts ?"
    },
-   "cover": "assets/covers/2601b3fe.png",
+   "cover": "covers/2601b3fe.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2013-11-29",
-   "has_cover": false
+   "has_cover": true
   },
   "0ae5dad8": {
    "id": "0ae5dad8",
@@ -46170,12 +46170,12 @@
     "controverse": "Tension majeure : comment les États panamazónicos (eux-mêmes responsables de la destruction) pourraient-ils reconnaître et appliquer les droits collectifs et la cosmovisión des peuples originaires quand leurs modèles économiques reposent précisément sur l'extraction ? Le texte dénonce l'inertie politique malgré l'évidence que les territoires indigènes protègent mieux la forêt que l'action de l'État.",
     "angle_journalistique": "Enquête : pourquoi, alors que les données scientifiques et les faits montrent que les territoires gérés par les peuples originaires protègent mieux l'Amazonie, les États refusent-ils systématiquement de reconnaître leurs droits et de leur transférer la souveraineté foncière ?"
    },
-   "cover": "assets/covers/0ae5dad8.png",
+   "cover": "covers/0ae5dad8.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2025-04-19",
-   "has_cover": false
+   "has_cover": true
   },
   "88dfd6e3": {
    "id": "88dfd6e3",
@@ -46274,12 +46274,12 @@
     "controverse": "La tension centrale : cette expropriation temporaire de l'usufruit viole-t-elle le droit constitutionnel à la propriété privée ? Plusieurs régimes ont été contestés devant la Cour constitutionnelle. L'auteure soutient que non, en ancrant le droit à une « fonction sociale » ; mais cela suppose de réinterpréter la propriété comme relative, pas absolue — ce que les défenseurs du droit de propriété classique rejettent.",
     "angle_journalistique": "Enquête : « Comment sept régions espagnoles ont transformé la crise du logement en innovation juridique : peut-on exproprier l'usage sans exproprier la propriété ? Que dit la Cour constitutionnelle ? »"
    },
-   "cover": "assets/covers/88dfd6e3.png",
+   "cover": "covers/88dfd6e3.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2022-12-05",
-   "has_cover": false
+   "has_cover": true
   },
   "684ffd64": {
    "id": "684ffd64",
@@ -46413,13 +46413,13 @@
     "controverse": "Tension centrale entre « campesino » comme catégorie politique unifiante (post-révolutions mexicaine, chinoise, russe, bolivienne) et la diversité des identités rurales réelles, notamment la subsomption ou le masquage de l'identité indigène : en Bolivie, le terme « campesino » est devenu une catégorie officielle d'État qui a enmascaré le caractère indigène abrumador de la population rurale.",
     "angle_journalistique": "Enquête sur la tension politique entre les définitions officielles/gouvernementales du « paysan » (qui servent à unifier administrativement pour mieux contrôler ou masquer les diversités) et les autodéfinitions des mouvements paysans eux-mêmes (indigènes, culturellement hybrides, territorialisées)."
    },
-   "cover": "assets/covers/684ffd64.png",
+   "cover": "covers/684ffd64.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-11-17T11:41:19Z",
    "doc_date": "2021-12-27",
    "archive_url": "http://web.archive.org/web/20220706130621/https://revistas.icanh.gov.co/index.php/rca/article/download/2130/1807",
-   "has_cover": false
+   "has_cover": true
   },
   "217fb88d": {
    "id": "217fb88d",
@@ -46554,13 +46554,13 @@
     "controverse": "Tension entre deux paradigmes d'accès à la nourriture : la 'sécurité alimentaire' (approche technocratique, centrée sur disponibilité/accès physique) vs la 'souveraineté alimentaire' (approche politique, exigeant contrôle des ressources et autodétermination). Plus profondément, affrontement entre ontologie occidentale (sujet/objet, société/nature séparées) et ontologies indígènes (non-dualistes, où communauté et ressources sont inséparables).",
     "angle_journalistique": "Enquête sur comment les organisations de base paysannes et indígènes en Amérique latine (Via Campesina, MST) traduisent concrètement la souveraineté alimentaire en luttes pour le contrôle territorial des terres collectives, des semences et de l'eau, plutôt que de se laisser enfermer dans le discours technocratique de 'sécurité alimentaire'."
    },
-   "cover": "assets/covers/217fb88d.png",
+   "cover": "covers/217fb88d.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-11-17T11:41:19Z",
    "doc_date": "2018-06-12",
    "archive_url": "http://web.archive.org/web/20260609064831/https://revistas.icanh.gov.co/index.php/rca/article/download/464/392",
-   "has_cover": false
+   "has_cover": true
   },
   "59028c2b": {
    "id": "59028c2b",
@@ -46675,13 +46675,13 @@
     "angle_journalistique": "Enquête sur les fondements juridiques (constitutionnels, droit international autochtone) que mobilisent les mouvements indígenas colombiens pour transformer l'absence de droits formels en légitimité suffisante pour justifier l'occupation : quels précédents légaux et arrêts de cour soutiennent cette requalification ?",
     "acteurs": []
    },
-   "cover": "assets/covers/59028c2b.png",
+   "cover": "covers/59028c2b.jpg",
    "versions": [],
    "link_status": "ok",
    "archive_url": "http://web.archive.org/web/20240709173042/https://revistas.urosario.edu.co/index.php/sociojuridicos/article/download/7641/7690",
    "doc_date": "2022-08-25",
    "link_checked": "2026-11-23T11:54:35Z",
-   "has_cover": false
+   "has_cover": true
   },
   "a1543a19": {
    "id": "a1543a19",
@@ -46766,12 +46766,12 @@
     "controverse": "Paradoxe central : pourquoi les travailleurs informels refusent-ils l'accès à des droits d'usage légalisés, sécurisés, et à bas coût ? Cela soulève des questions sur la confiance envers les institutions, les véritables barrières à la formalisation (au-delà du rationnel économique), et le décalage entre offre institutionnelle et demande réelle des acteurs précaires.",
     "angle_journalistique": "Enquête : Quelles sont les vraies raisons pour lesquelles les travailleurs urbains précaires refusent la légalisation et la protection de leurs droits ? Que révèle ce rejet sur la qualité de la régulation gouvernementale en contexte informel ?"
    },
-   "cover": "assets/covers/a1543a19.png",
+   "cover": "covers/a1543a19.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2017-10-23",
-   "has_cover": false
+   "has_cover": true
   },
   "16fe173f": {
    "id": "16fe173f",
@@ -46913,12 +46913,12 @@
     "controverse": "Tension majeure : la réforme agraire du 21e siècle adopte une rhétorique progressive (communs, coopératives, durabilité, droits autochtones) mais vide ces concepts de tout potentiel transformatif. Elle canalise les mouvements vers des solutions technocratiques (dialogue multi-acteurs, auto-régulation, processus consultatifs) qui laissent intacte l'inégalité foncière et l'accaparement des terres. Le « néolibéralisme progressiste » est une co-optation.",
     "angle_journalistique": "Enquête : comment les agences de développement et la Banque mondiale utilisent-elles la rhétorique des « commons » et des « coopératives » pour détourner les demandes réelles de redistribution agraire en Indonésie et dans le Sud global ?"
    },
-   "cover": "assets/covers/16fe173f.png",
+   "cover": "covers/16fe173f.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2021-07-22",
-   "has_cover": false
+   "has_cover": true
   },
   "510c2d69": {
    "id": "510c2d69",
@@ -47017,12 +47017,12 @@
     "controverse": "Controverse académique interne : l'auteur critique une approche de recherche qui étudie les villages isolément (approche « point ») sans saisir les systèmes territoriaux larges. Il plaide pour une étude spatiale intégrée où la complexité des régimes fonciers débordant les frontières administratives devient compréhensible.",
     "angle_journalistique": "Comment le Japon rural historique gérait-il les terres communes avec égalité de droits entre foyers? Quelles leçons ses systèmes de forêts collectives offrent-ils aux débats contemporains sur les biens communs face aux privatisations et au land grabbing?"
    },
-   "cover": "assets/covers/510c2d69.png",
+   "cover": "covers/510c2d69.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2009-03-01",
-   "has_cover": false
+   "has_cover": true
   },
   "ce08b5a4": {
    "id": "ce08b5a4",
@@ -47142,12 +47142,12 @@
     "controverse": "Tension irrésolue entre propriété privée et propriété commune : le texte affirme vouloir à la fois maintenir la protection de la propriété privée ET instituer une propriété commune globale de la terre. Comment ces deux régimes coexistent concrètement quand les intérêts privés entrent en conflit avec l'intérêt commun ? Le mécanisme demeure obscur.",
     "angle_journalistique": "Enquête : pourquoi l'atmosphère, l'Antarctique et les hautes mers disposent de traités internationaux depuis 30 ans, tandis que la terre — massivement achetée par le Royaume-Uni et la Chine en Afrique depuis 2000 — reste sans régulation mondiale ?"
    },
-   "cover": "assets/covers/ce08b5a4.png",
+   "cover": "covers/ce08b5a4.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2017-05-26",
-   "has_cover": false
+   "has_cover": true
   },
   "ad9246f1": {
    "id": "ad9246f1",
@@ -47239,7 +47239,7 @@
     "controverse": "Tension entre l'approche essentialiste traditionnelle (les biens communs ont une nature propre) et l'approche constructiviste proposée (les biens communs sont construits par les luttes sociales et les négociations politiques entre groupes).",
     "angle_journalistique": "Comment les technologies numériques et l'intelligence artificielle redéfinissent-elles la notion même de bien commun et imposent-elles de nouvelles formes de régulation ?"
    },
-   "cover": "assets/covers/ad9246f1.png",
+   "cover": "covers/ad9246f1.jpg",
    "versions": [],
    "score_initial": 5,
    "score_final": 4,
@@ -47247,7 +47247,7 @@
    "archive_url": "http://web.archive.org/web/20260309185330/https://www.scielo.br/j/ss/a/rPqVfvrWLcc6hS33rYSmbSd/?format=pdf&lang=es",
    "doc_date": "2009-06-08",
    "link_checked": "2026-11-21T10:46:49Z",
-   "has_cover": false
+   "has_cover": true
   },
   "f036ef85": {
    "id": "f036ef85",
@@ -47369,11 +47369,11 @@
     "controverse": "Tension centrale entre les savoirs et capacités de gestion collective existant dans les communs fonciers et le refus ou l'indifférence des institutions officielles (État, ONF, communes) à les reconnaître et valoriser. L'État déploie des programmes d'aide aux communes rurales sans mobiliser les compétences citoyennes disponibles au sein des propriétés collectives, alors même que ces territoires en regorgent.",
     "angle_journalistique": "Enquête : pourquoi les villages de montagne qui gèrent collectivement des forêts depuis des siècles sont-ils ignorés par les programmes d'aide rurale de l'État, malgré le savoir-faire reconnu que ces communautés possèdent ?"
    },
-   "cover": "assets/covers/f036ef85.png",
+   "cover": "covers/f036ef85.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
-   "has_cover": false
+   "has_cover": true
   },
   "d53c0a12": {
    "id": "d53c0a12",
@@ -47515,11 +47515,11 @@
     "controverse": "Tension centrale entre participation citoyenne réelle et « fausse participation » institutionnelle ; questionnement sur la compatibilité entre le respect des usages et attachements conflictuels (« on peut être attaché à un même ruisseau avec des enjeux différents ») et la construction d'une communauté cohérente. Le texte soulève aussi l'incompatibilité entre les structures marchandes du tourisme (platforms numériques, codes, intermédiation) et la logique de rencontre directe que le modèle défend.",
     "angle_journalistique": "Enquête sur comment une convention européenne peu connue, portée par la société civile de base (Marseille, Venise, Vitrolles), a réussi à infléchir la stratégie institutionnelle du Conseil de l'Europe — et ce qu'elle révèle sur la capacité transformatrice de la participation locale quand elle se donne des cadres juridiques."
    },
-   "cover": "assets/covers/d53c0a12.png",
+   "cover": "covers/d53c0a12.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
-   "has_cover": false
+   "has_cover": true
   },
   "0bf022d5": {
    "id": "0bf022d5",
@@ -47683,12 +47683,12 @@
     "controverse": "Le texte documente une tension majeure : bien que les femmes paysannes soient essentielles aux mouvements contre-hégémoniques et aux luttes agraires, elles restent exclues de l'accès et de la titulation foncière, des espaces de décision, et subissent oppressions genrées et violences. La question implicite : comment construire une réforme agraire et une agriculture paysanne qui ne réplique pas les hiérarchies sexuées existantes ?",
     "angle_journalistique": "Enquête : comment les femmes du MST et des mouvements paysans brésiliens combinent agroécologie, lutte foncière et féminisme au-delà des discours — quel rôle jouent-elles réellement dans les assentamentos, et pourquoi les politiques publiques les invisibilisent encore ?"
    },
-   "cover": "assets/covers/0bf022d5.png",
+   "cover": "covers/0bf022d5.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2018-01-05",
-   "has_cover": false
+   "has_cover": true
   },
   "1c8437cd": {
    "id": "1c8437cd",
@@ -47856,12 +47856,12 @@
     "controverse": "Tension centrale entre deux paradigmes : approche institutionnaliste-optimiste (Ostrom) qui croit à la capacité de l'action collective à gérer les ressources sous les bonnes conditions, versus approche critique marxiste qui voit les commons urbains d'abord comme résistance/réponse aux enclosures néolibérales. Les deux n'ont pas le même rapport au conflit urbain et à la transformation sociale.",
     "angle_journalistique": "Enquête comparative sur les expériences concrètes de commons urbains (cooperativas de vivienda en Catalogne, huertos comunitarios en Amérique latine, jardines en NY) : comment ces modèles confrontent-ils la gentrification et la spéculation immobilière ? Succès, freins légaux, coalitions politiques."
    },
-   "cover": "assets/covers/1c8437cd.png",
+   "cover": "covers/1c8437cd.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2015-12-30",
-   "has_cover": false
+   "has_cover": true
   },
   "7b77750e": {
    "id": "7b77750e",
@@ -47962,12 +47962,12 @@
     "controverse": "Le texte note qu'il y a des cas où l'action collective n'a pas amélioré la situation des paysans. L'histoire des coopératives éthiopiennes révèle un risque majeur : les régimes autoritaires peuvent les détourner à des fins de contrôle politique (période socialiste 1974–1991), créant une méfiance durable envers les formes d'organisation collectives.",
     "angle_journalistique": "Enquêter sur le terrain : est-ce que les coopératives agricoles éthiopiennes sortent réellement les paysans de la pauvreté, ou les intègrent-elles juste plus efficacement au marché capitaliste sans résoudre l'insécurité foncière structurelle ?"
    },
-   "cover": "assets/covers/7b77750e.png",
+   "cover": "covers/7b77750e.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2017-03-21",
-   "has_cover": false
+   "has_cover": true
   },
   "ded7eaa1": {
    "id": "ded7eaa1",
@@ -48081,12 +48081,12 @@
     "controverse": "L'article soulève une tension analytique implicite : comment concilier une critique radicale du système agro-alimentaire industriel (qui a marginalisé le campesinado) avec la revendication de reconnaissance et de visibilité pour les femmes paysannes qui ont participé à ce système ? Autrement dit : s'agit-il de valoriser l'agriculture paysanne familiale, ou de la critiquer comme forme de domestication des femmes ?",
     "angle_journalistique": "Enquête : Qui sont les femmes paysannes oubliées du Pays Basque ? Que devient le patrimoine agricole familial quand celles qui l'ont construit pendant générations sont effacées de la mémoire collective ?"
    },
-   "cover": "assets/covers/ded7eaa1.png",
+   "cover": "covers/ded7eaa1.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2018-09-11",
-   "has_cover": false
+   "has_cover": true
   },
   "9a0dea36": {
    "id": "9a0dea36",
@@ -48252,12 +48252,12 @@
     "controverse": "Tension fondamentale entre deux régimes de propriété : d'un côté les systèmes coutumiers africains de propriété commune et d'usage collectif, historiquement établis ; de l'autre, l'imposition coloniale et la perpétuation post-indépendance d'une propriété individuelle de style européen, accompagnée d'une appropriation massive par l'État justifiée par la rhétorique du trusteeship. La question centrale : les nouvelles constitutions et lois foncières africaines reconnaîtront-elles et légaliseront-elles le droit de détenir et gérer collectivement les communs fonciers, ou perpétueront-elles la dépossession imposée ?",
     "angle_journalistique": "Enquête comparative sur comment les nouveaux codes fonciers adoptés en Afrique de l'Est et du Sud au tournant des années 2000 (Kenya, Zimbabwe, Namibie notamment) choisissent de résoudre (ou non) le conflit entre reconnaissance des droits coutumiers de propriété collective et privatisation/étatisation des terres."
    },
-   "cover": "assets/covers/9a0dea36.png",
+   "cover": "covers/9a0dea36.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2000-03-22",
-   "has_cover": false
+   "has_cover": true
   },
   "87d237f9": {
    "id": "87d237f9",
@@ -48376,12 +48376,12 @@
     "angle_journalistique": "Enquête comparative : identifier dans les programmes de habitat coopératif latino-américains quelles expériences réussissent à maintenir une autonomie réelle hors-marché, et quels dispositifs institutionnels/juridiques (fiducies, propriété collective, etc.) les protègent de la re-spéculation.",
     "acteurs": []
    },
-   "cover": "assets/covers/87d237f9.png",
+   "cover": "covers/87d237f9.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2024-02-21",
-   "has_cover": false
+   "has_cover": true
   },
   "edd2691f": {
    "id": "edd2691f",
@@ -48500,12 +48500,12 @@
     "controverse": "Tension centrale entre diagnostic pertinent (patriarchie + privatisation foncière = exclusion des femmes) et solution réformiste (intégration genrée des politiques agricoles mainstream). Le texte identifie les obstacles structurels mais propose une cooptation possible plutôt qu'une transformation des régimes fonciers eux-mêmes.",
     "angle_journalistique": "Enquête : « Les femmes fantômes de l'agriculture nigériane — comment les agricultrices produisent 65% de la nourriture mais possèdent moins de 10% des terres et n'accèdent pas aux crédits »."
    },
-   "cover": "assets/covers/edd2691f.png",
+   "cover": "covers/edd2691f.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2021-09-17",
-   "has_cover": false
+   "has_cover": true
   },
   "41e18c26": {
    "id": "41e18c26",
@@ -48602,11 +48602,11 @@
     "controverse": "Pas de controverse identifiée. Le texte propose une explication causale (capital social → déclin) sans engager de débat politique ou d'opposition d'intérêts.",
     "angle_journalistique": "Enquête sur le terrain auprès de coopératives agricoles qui ont déclaré faillite ou fusionné : comment l'absence de confiance et l'ambiguïté des droits de propriété ont précédé l'effondrement, témoignages de membres et décideurs."
    },
-   "cover": "assets/covers/41e18c26.png",
+   "cover": "covers/41e18c26.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
-   "has_cover": false
+   "has_cover": true
   },
   "a78347a3": {
    "id": "a78347a3",
@@ -48740,12 +48740,12 @@
     "controverse": "Tension entre approches technocratiques de « food security » (accès nutritif) et perspective politique de « food sovereignty » (pouvoir communautaire). Le texte critique ceux qui rejettent les mouvements paysans comme « romantics pining for an unattainable past » — argument qui fléchit dès qu'on centre l'analyse sur les droits des femmes et les chiffres concrets de leur charge de production.",
     "angle_journalistique": "Enquête sur les femmes qui produisent 43% de la nourriture mondiale mais restent systématiquement discriminées d'accès à la terre, aux crédits et aux technos — et comment cette invisibilité perpétue la faim et invalide toute politique alimentaire qui l'ignore."
    },
-   "cover": "assets/covers/a78347a3.png",
+   "cover": "covers/a78347a3.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2012-06-05",
-   "has_cover": false
+   "has_cover": true
   },
   "39441dfc": {
    "id": "39441dfc",
@@ -48889,13 +48889,13 @@
     "controverse": "Tension entre modèle agro-industriel mondialisé (transgéniques, biocarburants, énergies fossiles) et paradigme agroécologique paysan autonome. Le texte positionne ces deux systèmes comme irréconciliables : l'un dépend de la concentration foncière et des intrants externes ; l'autre repose sur la diversité, l'autonomie locale et le savoir-faire paysan.",
     "angle_journalistique": "Enquête : Au Brésil, comment 85% des agriculteurs occupant seulement 30% des terres produisent-ils 84% du manioc et 67% des haricots ? Qu'est-ce que les grandes exploitations ratent que la paysannerie réussit ?"
    },
-   "cover": "assets/covers/39441dfc.png",
+   "cover": "covers/39441dfc.jpg",
    "versions": [],
    "link_status": "ok",
    "archive_url": "http://web.archive.org/web/20240907074137/https://link.springer.com/content/pdf/10.1007/s13593-011-0065-6.pdf",
    "doc_date": "2012-01-13",
    "link_checked": "2026-12-01T20:42:15Z",
-   "has_cover": false
+   "has_cover": true
   },
   "f873e704": {
    "id": "f873e704",
@@ -49015,13 +49015,13 @@
     "controverse": "La tension centrale est la domination masculine persistante dans les mouvements de lutte paysans même 'mixtes' (comme le MST), qui a forcé les femmes à conquérir une représentation minimale institutionnelle (cota de 30%). Cela pose une question structurelle : comment combattre simultanément le patriarcat et le capitalisme agraire dans un seul mouvement ?",
     "angle_journalistique": "Enquête : comment les femmes sans-terre du MST ont-elles transformé le mouvement de réforme agraire de l'intérieur en imposant une agenda féministe — et que signifie ce féminisme paysan pour la construction d'une alternative agraire vraiment émancipatrice ?"
    },
-   "cover": "assets/covers/f873e704.png",
+   "cover": "covers/f873e704.jpg",
    "versions": [],
    "link_status": "ok",
    "archive_url": "http://web.archive.org/web/20250612041244/https://periodicos.ufba.br/index.php/crh/article/download/42344/24869",
    "doc_date": "2021-06-18",
    "link_checked": "2026-12-01T20:42:15Z",
-   "has_cover": false
+   "has_cover": true
   },
   "782b7ee8": {
    "id": "782b7ee8",
@@ -49219,13 +49219,13 @@
     "controverse": "Le texte ne soulève pas de controverse explicite. Il énonce plutôt un diagnostic partagé : l'exclusion historique des savoirs originaires de l'académie latino-américaine et le besoin urgent de décolonisation épistémique. Implicitement, il implique une tension entre l'académie occidentale dominante et les épistémologies locales marginalisées.",
     "angle_journalistique": "Enquête sur la manière dont les projets de recherche interculturels latino-américains redéfinissent ce qu'est « apprendre » et « connaître », en plaçant les savoirs territorialisés des peuples autochtones au même niveau que la science occidentale."
    },
-   "cover": "assets/covers/375334f1.png",
+   "cover": "covers/375334f1.jpg",
    "versions": [],
    "score_initial": 5,
    "score_final": 5,
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
-   "has_cover": false
+   "has_cover": true
   },
   "f075bd56": {
    "id": "f075bd56",
@@ -49350,12 +49350,12 @@
     "controverse": "L'autrice critique le fait que la théorie rurale et agraire latino-américaine a construit la catégorie « mujer rural » sur un binarisme sexo-genre qui exclut les personnes trans, créant des lacunes matérielles concrètes dans les politiques d'accès à la terre, restitution territoriale et visibilisation des despojo — ces absences ne sont pas juste académiques mais impliquent « peligros y vulnerabilidad para la vida ».",
     "angle_journalistique": "Enquête : pourquoi les politiques de restitution des terres et défense des territoires ancestraux en Amérique latine excluent-elles ou invisibilisent-elles systématiquement les personnes trans et non-binaires qui en sont aussi des actrices ?"
    },
-   "cover": "assets/covers/f075bd56.png",
+   "cover": "covers/f075bd56.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-07-27T15:12:54Z",
    "archive_url": "http://web.archive.org/web/20240909164935/https://revistacontroversia.com/index.php/controversia/article/download/1269/1022",
-   "has_cover": false
+   "has_cover": true
   },
   "ddc6e0b0": {
    "id": "ddc6e0b0",
@@ -49462,12 +49462,12 @@
     "controverse": "Tension centrale entre la preservation de l'identité coopérative (logique associative, service aux adhérents) et la nécessité de survivre dans la compétition capitaliste globale (logique actionnariale, accumulation de capital via les filiales). Cette hybridation crée un distancement inévitable entre la coopérative et ses associés, menaçant la légitimité même de la structure coopérative.",
     "angle_journalistique": "Les géants français de l'agroalimentaire (Sodiaal, InVivo, Tereos) issus du mouvement coopératif paysan historique : enquête sur comment les « églises de la solidarité rurale » se sont métamorphosées en multinationales actionnarielles."
    },
-   "cover": "assets/covers/ddc6e0b0.png",
+   "cover": "covers/ddc6e0b0.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2016-04-11",
-   "has_cover": false
+   "has_cover": true
   },
   "ca782793": {
    "id": "ca782793",
@@ -49599,12 +49599,12 @@
     "controverse": "Le document pose une tension centrale : la révolution verte a échoué à réduire la faim, non par manque de production (suffisante existe) mais par inégalité structurelle d'accès à la terre et aux ressources productives. Cela implique que la solution technique (augmenter les rendements) ne peut pas résoudre un problème politique (inégalité foncière et pauvreté).",
     "angle_journalistique": "Enquête : pourquoi les paysans qui produisent la moitié de la nourriture mondiale vivent-ils dans la pauvreté extrême ? Reportage sur la relation entre inégalité d'accès à la terre et persistance de la faim."
    },
-   "cover": "assets/covers/ca782793.png",
+   "cover": "covers/ca782793.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2013-09-23",
-   "has_cover": false
+   "has_cover": true
   },
   "05f03781": {
    "id": "05f03781",
@@ -49703,12 +49703,12 @@
     "controverse": "Tension fondamentale entre deux logiques urbaines : la dynamique économique générée par la financiarisation et la spéculation immobilière d'un côté, et le besoin croissant d'accès au logement et d'espace urbain comme droit collectif de l'autre. Le texte pose la question de savoir comment articuler une politique du droit à la ville avec des pratiques de construction horizontale du commun urbain.",
     "angle_journalistique": "Enquête sur comment la Plataforma de Afectados por la Hipoteca transforme des luttes défensives contre les expulsions immobilières en expériences positives de production de 'communs urbains'—quels modèles de propriété ou de gestion collective émergent de ces pratiques?"
    },
-   "cover": "assets/covers/05f03781.png",
+   "cover": "covers/05f03781.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2018-10-26",
-   "has_cover": false
+   "has_cover": true
   },
   "9975470e": {
    "id": "9975470e",
@@ -49806,14 +49806,14 @@
     "controverse": "Tension centrale entre le droit des archéologues à étudier et 'conserver' le patrimoine archéologique (souvent en l'extrayant des communautés) et le droit inaliénable des communautés originaires à contrôler, interpréter et bénéficier économiquement de ce patrimoine. Débat sur la délimitation entre recherche scientifique et souveraineté culturelle autochtone.",
     "angle_journalistique": "Enquête sur la renégociation des rapports de force entre institutions de recherche scientifique et peuples autochtones autour du patrimoine culturel marchandisé par le tourisme : quels modèles de co-gestion émergent, quels conflits persistent, comment les communautés revendicateurs articulent autonomie territoriale et accès aux revenus?"
    },
-   "cover": "assets/covers/9975470e.png",
+   "cover": "covers/9975470e.jpg",
    "versions": [],
    "score_initial": 4,
    "score_final": 6,
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2003-12-23",
-   "has_cover": false
+   "has_cover": true
   },
   "61797131": {
    "id": "61797131",
@@ -49979,13 +49979,13 @@
     "controverse": "Tension centrale entre l'autonomisation agroécologique réelle des femmes (renforcement individuel et collectif, maintien des savoirs paysans, défense pratique du territoire) et l'absence de transformation des droits fonciers formels (titularité masculine persistante, exclusion des assemblées ejidales, inégalité persistante malgré les réformes légales). L'agroécologie crée une puissance d'agir sans changer les structures patriarcales ni les régimes fonciers—deux luttes qui restent parallèles.",
     "angle_journalistique": "Enquête : comment ces femmes chiapanèques du mouvement autochtone utilisent-elles leurs petits jardins comme bases de résistance territoriale, alors que les droits fonciers officiels leur échappent toujours ?"
    },
-   "cover": "assets/covers/61797131.png",
+   "cover": "covers/61797131.jpg",
    "versions": [],
    "link_status": "ok",
    "archive_url": "http://web.archive.org/web/20220902190715/https://www.ciad.mx/estudiosociales/index.php/es/article/download/1253/824",
    "doc_date": "2022-08-29",
    "link_checked": "2026-12-05T11:36:25Z",
-   "has_cover": false
+   "has_cover": true
   },
   "85ac1cdf": {
    "id": "85ac1cdf",
@@ -50079,13 +50079,13 @@
     "controverse": "Le texte ne pose pas de controverse interne ; c'est un cadre d'analyse homogène de tradition critique. La tension centrale exposée est celle entre accumulation capitaliste et communs urbains, mais elle n'est pas débattue — elle est affirmée comme structurelle.",
     "angle_journalistique": "Enquête sur la manière dont les gouvernements latino-américains facilitent, via des investissements publics en infrastructure, l'appropriation privée des terres publiques urbaines par les corporations immobilières — et les effets de gentrification et de dépossession qui en résultent."
    },
-   "cover": "assets/covers/85ac1cdf.png",
+   "cover": "covers/85ac1cdf.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-10-21T08:24:52Z",
    "doc_date": "2020-02-25",
    "archive_url": "http://web.archive.org/web/20240713141033/https://www.e-publicacoes.uerj.br/index.php/rdc/article/download/38493/32456",
-   "has_cover": false
+   "has_cover": true
   },
   "037cb37e": {
    "id": "037cb37e",
@@ -50191,12 +50191,12 @@
     "controverse": "Débat académique structurant : Hardin (tragédie des communs inévitable) vs. Ostrom/Young (institutions collectives viables) vs. perspective critique du texte (institutions viables, mais façonnées par le pouvoir inégal). Le texte se positionne pour la viabilité institutionnelle tout en soulignant que ce ne sont jamais les plus efficaces qui émergent, mais les plus conformes aux intérêts des dominants.",
     "angle_journalistique": "Enquête : quels systèmes coutumiers de gestion pastorale existaient en Afrique avant le colonialisme ? Qui profite de leur destruction ? Cartographie des enclosures foncières en Afrique de l'Ouest et Est, entretiens avec pasteurs expropriés."
    },
-   "cover": "assets/covers/037cb37e.png",
+   "cover": "covers/037cb37e.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2013-03-22",
-   "has_cover": false
+   "has_cover": true
   },
   "83fad0f1": {
    "id": "83fad0f1",
@@ -50294,12 +50294,12 @@
     "controverse": "Tension centrale entre une théorie académique fragmentée et contradictoire des communs urbains (approches juridico-économique, marxiste, pragmatique qui ne concordent pas entre elles) et les pratiques réelles des mouvements sociaux barcelonais. Question ouverte : les communs urbains sont-ils des vecteurs de transformation radicale anticapitaliste, ou des innovations réformistes et palliatives ?",
     "angle_journalistique": "Quels sont les 28 projets concrets analysés à Barcelone, et comment ces expériences d'autogestion urbaine ont-elles transformé ou échoué à transformer l'accès au logement et aux ressources urbaines au cours de la décennie ?"
    },
-   "cover": "assets/covers/83fad0f1.png",
+   "cover": "covers/83fad0f1.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2021-07-25",
-   "has_cover": false
+   "has_cover": true
   },
   "4ee36902": {
    "id": "4ee36902",
@@ -50411,13 +50411,13 @@
     "controverse": "Les auteurs contestent le dogme économiste dominant selon lequel le système foncier coutumier serait un obstacle majeur au développement agricole et à l'investissement paysan. Ils défendent qu'il est au contraire flexible et adaptatif. En arrière-plan : un débat plus large au Burkina Faso sur la politique foncière — faut-il accélérer la privatisation ou laisser la transition se faire progressivement ? Les auteurs refusent d'endosser rigidement l'une ou l'autre position et privilégient une approche empirique pour montrer que les régimes coutumiers ne sont pas intrinsèquement dysfonctionnels.",
     "angle_journalistique": "Enquêter dans les mêmes villages du Burkina Faso pour vérifier si l'accélération de la privatisation foncière (quand elle se produit) entraîne réellement une meilleure conservation des sols et un développement agricole amélioré, ou si elle provoque plutôt une concentration des terres et un appauvrissement des paysans sans-terre."
    },
-   "cover": "assets/covers/4ee36902.png",
+   "cover": "covers/4ee36902.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-07-27T15:12:54Z",
    "doc_date": "2007-07-18",
    "archive_url": "http://web.archive.org/web/20260607074700/https://www.nss-journal.org/articles/nss/pdf/2007/02/nss7202.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "3ab1a62b": {
    "id": "3ab1a62b",
@@ -50535,13 +50535,13 @@
     "controverse": "Tension irrésolue entre deux orientations officielles : les institutions internationales promeuvent simultanément l'agriculture familiale comme «meilleur moyen» d'assurer sécurité alimentaire et foncière, TOUT EN soutenant les investissements privés étrangers (agrobusiness) qui menacent directement cette même agriculture familiale. Les réformes foncières accélèrent ce processus en convertissant les droits collectifs/coutumiers en propriété privée, facilitant l'accaparement.",
     "angle_journalistique": "Enquête : comment les mêmes institutions (FAO, Banque mondiale, Nepad) peuvent-elles promouvoir simultanément l'agriculture familiale ET l'agrobusiness comme solutions à la crise alimentaire africaine, sans admettre qu'elles se détruisent mutuellement ?"
    },
-   "cover": "assets/covers/3ab1a62b.png",
+   "cover": "covers/3ab1a62b.jpg",
    "versions": [],
    "link_status": "unchecked",
    "link_checked": "2026-07-27T15:12:54Z",
    "doc_date": "2016-04",
    "archive_url": "http://web.archive.org/web/20260517211301/https://www.nss-journal.org/articles/nss/pdf/2016/04/nss170001.pdf",
-   "has_cover": false
+   "has_cover": true
   },
   "4ac23f59": {
    "id": "4ac23f59",
@@ -50640,12 +50640,12 @@
     "controverse": "Le document soulève une tension centrale : qui contrôle l'accès et l'usage des ressources naturelles communes (les humedales) en zones urbaines ? D'un côté, les intérêts immobiliers et industriels cherchent à marchandiser ces terres ; de l'autre, les écosystèmes et les communautés qui en dépendent. La legislación laxa chilienne penche clairement du côté des premiers, ce qui pose une question de justice écologique et de pouvoir.",
     "angle_journalistique": "Enquête : pourquoi les zones humides urbaines — présentées comme des 'communs' écologiques — disparaissent-elles si rapidement en Amérique latine ? Qui en profite, qui en pâtit, et existe-t-il des modèles alternatifs de gouvernance de ces espaces ?"
    },
-   "cover": "assets/covers/4ac23f59.png",
+   "cover": "covers/4ac23f59.jpg",
    "versions": [],
    "link_status": "ok",
    "link_checked": "2026-11-29T11:41:06Z",
    "doc_date": "2021-01-30",
-   "has_cover": false
+   "has_cover": true
   },
   "10c92b7a": {
    "id": "10c92b7a",
@@ -50768,13 +50768,13 @@
     "controverse": "Le principal désaccord identifié par les auteurs : le concept de « commun urbain » est populaire mais conceptuellement instable. Deux approches théoriques s'opposent — l'une abstraite et généralisatrice, l'autre empirique et située — sans que l'une ne résolve les problèmes de l'autre. La proposition est de les dépasser en ancrant l'analyse dans les pratiques réellement existantes et le contexte spécifique.",
     "angle_journalistique": "Enquête sur les expériences concrètes de gestion collective d'espaces urbains en Amérique latine (jardins partagés, espaces occupés, initiatives de justice spatiale) — comment diffèrent-elles des modèles nord-américains ou européens, et qu'apprennent-elles sur l'alternative au néolibéralisme urbain ?"
    },
-   "cover": "assets/covers/10c92b7a.png",
+   "cover": "covers/10c92b7a.jpg",
    "versions": [],
    "link_status": "unchecked",
    "archive_url": "http://web.archive.org/web/20260307183514/https://www.scielo.br/j/urbe/a/JXRCCkXyDn4Y43F54Gmkpsp/?lang=es&format=pdf",
    "doc_date": "2021-06-08",
    "link_checked": "2026-10-07T14:55:21Z",
-   "has_cover": false
+   "has_cover": true
   },
   "78299ef6": {
    "id": "78299ef6",
