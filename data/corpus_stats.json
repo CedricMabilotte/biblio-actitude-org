@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:42:27Z",
+  "generated_at": "2026-12-07T14:42:37Z",
   "total": 2531,
   "total_docs": 2531,
   "total_downloaded": 1649,
@@ -575,13 +575,13 @@
     }
   ],
   "discovery": {
-    "candidats": 8475,
-    "promus": 341,
-    "promus_a_qualifier": 6,
+    "candidats": 8742,
+    "promus": 344,
+    "promus_a_qualifier": 0,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
-    "rejetes": 124,
+    "rejetes": 132,
     "telechargement_impossible": 101,
-    "deja_au_catalogue": 84
+    "deja_au_catalogue": 85
   }
 }
