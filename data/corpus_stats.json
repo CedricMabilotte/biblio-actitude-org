@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T19:17:37Z",
-  "total": 2531,
-  "total_docs": 2531,
+  "generated_at": "2026-12-13T17:26:42Z",
+  "total": 2580,
+  "total_docs": 2580,
   "total_downloaded": 1649,
   "total_published": 1149,
   "by_lang": {
-    "en": 1189,
+    "en": 1208,
     "fr": 440,
+    "inconnu": 323,
     "es": 311,
-    "inconnu": 298,
     "pt": 232,
-    "de": 43,
+    "de": 48,
     "it": 8,
     "sw": 5,
     "el": 2,
@@ -19,12 +19,12 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1189,
+    "en": 1208,
     "fr": 440,
+    "inconnu": 323,
     "es": 311,
-    "inconnu": 298,
     "pt": 232,
-    "de": 43,
+    "de": 48,
     "it": 8,
     "sw": 5,
     "el": 2,
@@ -34,7 +34,7 @@
   },
   "by_source": {
     "La Vía Campesina — publications (WP REST)": 565,
-    "Archive.org — commons / enclosure / agrarian (strict)": 352,
+    "Archive.org — commons / enclosure / agrarian (strict)": 396,
     "MST Brésil — biblioteca (WP REST API)": 211,
     "CRAS (Centre de Recherches sur les Alternatives Sociales)": 124,
     "Archive.org — théorie des communs (Ostrom, CPR, collective action)": 122,
@@ -49,10 +49,10 @@
     "CrimethInc — zines": 33,
     "Infokiosques.net — Squat (rapport à l'habiter)": 31,
     "HAL — paysannerie / agriculture vivrière": 30,
+    "Böll Stiftung — Agriculture & Food (EN topic)": 26,
     "MINAG Cuba — Agricultura Urbana (publications)": 24,
     "HAL — communs fonciers": 22,
     "Nyéléni — documents finaux": 22,
-    "Böll Stiftung — Agriculture & Food (EN topic)": 21,
     "discovery (openalex)": 21,
     "Archive.org — Cuba agriculture agroécologie": 17,
     "Archive.org — commons / enclosure": 16,
@@ -93,15 +93,15 @@
     "1950s": 18,
     "1960s": 16,
     "1970s": 16,
-    "1980s": 26,
-    "1990s": 14,
-    "2000s": 173,
-    "2010s": 546,
-    "2020s": 921,
-    "inconnu": 799
+    "1980s": 27,
+    "1990s": 15,
+    "2000s": 176,
+    "2010s": 547,
+    "2020s": 928,
+    "inconnu": 835
   },
   "by_score": {
-    "0": 650,
+    "0": 699,
     "1": 255,
     "2": 202,
     "3": 120,
@@ -114,7 +114,7 @@
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2370,
+    "autre": 2419,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -124,17 +124,15 @@
   },
   "by_orientation": {
     "militant": 1284,
-    "academique": 899,
-    "institutionnel": 185,
+    "academique": 943,
+    "institutionnel": 190,
     "non_renseigne": 163
   },
   "blind_spots": [
-    "Forte dominante militante (50.7%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
   "biais_connus": [
-    "Forte dominante militante (50.7%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
@@ -151,7 +149,7 @@
       "url": "https://archive.org/advancedsearch.php?q=%28subject%3A%22agrarian%22+OR+subject%3A%22peasant%22+OR+subject%3A%22land+reform%22+OR+subject%3A%22enclosure%22+OR+subject%3A%22commons%22%29+AND+language%3A%28eng+OR+fra+OR+spa%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
       "orientation": "academique",
-      "count": 352
+      "count": 396
     },
     {
       "label": "MST Brésil — biblioteca (WP REST API)",
@@ -245,6 +243,13 @@
       "count": 30
     },
     {
+      "label": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "url": "https://www.boell.de/en/topics/agriculture",
+      "type": "deep_html",
+      "orientation": "institutionnel",
+      "count": 26
+    },
+    {
       "label": "MINAG Cuba — Agricultura Urbana (publications)",
       "url": "https://www.minag.gob.cu/category/categoria-publicaciones/agricultura-urbana/",
       "type": "deep_html",
@@ -264,13 +269,6 @@
       "type": "deep_html",
       "orientation": "militant",
       "count": 22
-    },
-    {
-      "label": "Böll Stiftung — Agriculture & Food (EN topic)",
-      "url": "https://www.boell.de/en/topics/agriculture",
-      "type": "deep_html",
-      "orientation": "institutionnel",
-      "count": 21
     },
     {
       "label": "Archive.org — Cuba agriculture agroécologie",
@@ -575,9 +573,9 @@
     }
   ],
   "discovery": {
-    "candidats": 8787,
-    "promus": 350,
-    "promus_a_qualifier": 6,
+    "candidats": 8793,
+    "promus": 351,
+    "promus_a_qualifier": 7,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
     "rejetes": 132,
