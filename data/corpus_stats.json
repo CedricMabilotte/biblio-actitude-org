@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T23:02:32Z",
-  "total": 2586,
-  "total_docs": 2586,
-  "total_downloaded": 1649,
-  "total_published": 1149,
+  "generated_at": "2026-12-17T09:39:27Z",
+  "total": 2588,
+  "total_docs": 2588,
+  "total_downloaded": 1651,
+  "total_published": 1151,
   "by_lang": {
-    "en": 1209,
+    "en": 1211,
     "fr": 440,
     "inconnu": 328,
     "es": 311,
@@ -19,7 +19,7 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1209,
+    "en": 1211,
     "fr": 440,
     "inconnu": 328,
     "es": 311,
@@ -33,7 +33,7 @@
     "tr": 1
   },
   "by_source": {
-    "La Vía Campesina — publications (WP REST)": 565,
+    "La Vía Campesina — publications (WP REST)": 567,
     "Archive.org — commons / enclosure / agrarian (strict)": 396,
     "MST Brésil — biblioteca (WP REST API)": 211,
     "CRAS (Centre de Recherches sur les Alternatives Sociales)": 124,
@@ -97,7 +97,7 @@
     "1990s": 15,
     "2000s": 177,
     "2010s": 547,
-    "2020s": 928,
+    "2020s": 930,
     "inconnu": 838
   },
   "by_score": {
@@ -109,12 +109,12 @@
     "5": 131,
     "6": 236,
     "7": 173,
-    "8": 423,
+    "8": 425,
     "9": 241,
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2425,
+    "autre": 2427,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -123,7 +123,7 @@
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1284,
+    "militant": 1286,
     "academique": 949,
     "institutionnel": 190,
     "non_renseigne": 163
@@ -142,7 +142,7 @@
       "url": "https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf",
       "type": "wp_rest",
       "orientation": "militant",
-      "count": 565
+      "count": 567
     },
     {
       "label": "Archive.org — commons / enclosure / agrarian (strict)",
@@ -573,9 +573,9 @@
     }
   ],
   "discovery": {
-    "candidats": 8877,
-    "promus": 352,
-    "promus_a_qualifier": 8,
+    "candidats": 8909,
+    "promus": 353,
+    "promus_a_qualifier": 9,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
     "rejetes": 132,
