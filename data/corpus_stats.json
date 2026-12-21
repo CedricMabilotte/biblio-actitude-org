@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T09:09:26Z",
-  "total": 2588,
-  "total_docs": 2588,
+  "generated_at": "2026-12-21T12:06:38Z",
+  "total": 2624,
+  "total_docs": 2624,
   "total_downloaded": 1651,
   "total_published": 1151,
   "by_lang": {
-    "en": 1211,
+    "en": 1245,
     "fr": 440,
     "inconnu": 328,
-    "es": 311,
+    "es": 313,
     "pt": 232,
     "de": 48,
     "it": 8,
@@ -19,10 +19,10 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1211,
+    "en": 1245,
     "fr": 440,
     "inconnu": 328,
-    "es": 311,
+    "es": 313,
     "pt": 232,
     "de": 48,
     "it": 8,
@@ -36,16 +36,16 @@
     "La Vía Campesina — publications (WP REST)": 567,
     "Archive.org — commons / enclosure / agrarian (strict)": 396,
     "MST Brésil — biblioteca (WP REST API)": 211,
+    "Archive.org — féminisme et communs (Federici, accumulation primitive)": 140,
+    "Archive.org — théorie des communs (Ostrom, CPR, collective action)": 133,
     "CRAS (Centre de Recherches sur les Alternatives Sociales)": 124,
-    "Archive.org — théorie des communs (Ostrom, CPR, collective action)": 122,
     "Infokiosques.net — Paysannerie & ruralité": 121,
     "Archive.org — community land trusts & housing commons": 119,
-    "Archive.org — féminisme et communs (Federici, accumulation primitive)": 117,
     "FIAN International — publications (WP REST)": 103,
     "CLACSO Libros (acceso abierto)": 99,
     "discovery_promoted": 72,
     "The Anarchist Library — OPDS (new releases)": 64,
-    "Archive.org — bienes comunes espagnol (15M/communs)": 40,
+    "Archive.org — bienes comunes espagnol (15M/communs)": 42,
     "CrimethInc — zines": 33,
     "Infokiosques.net — Squat (rapport à l'habiter)": 31,
     "HAL — paysannerie / agriculture vivrière": 30,
@@ -90,18 +90,18 @@
   "by_decade": {
     "1790s": 1,
     "1920s": 1,
-    "1950s": 18,
-    "1960s": 16,
+    "1950s": 19,
+    "1960s": 17,
     "1970s": 18,
     "1980s": 27,
     "1990s": 15,
-    "2000s": 177,
-    "2010s": 547,
-    "2020s": 930,
-    "inconnu": 838
+    "2000s": 182,
+    "2010s": 550,
+    "2020s": 931,
+    "inconnu": 863
   },
   "by_score": {
-    "0": 705,
+    "0": 741,
     "1": 255,
     "2": 202,
     "3": 120,
@@ -114,7 +114,7 @@
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2427,
+    "autre": 2463,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -123,8 +123,8 @@
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1286,
-    "academique": 949,
+    "militant": 1288,
+    "academique": 983,
     "institutionnel": 190,
     "non_renseigne": 163
   },
@@ -159,18 +159,25 @@
       "count": 211
     },
     {
-      "label": "CRAS (Centre de Recherches sur les Alternatives Sociales)",
-      "url": "https://cras31.info/",
-      "type": "deep_html",
-      "orientation": "militant",
-      "count": 124
+      "label": "Archive.org — féminisme et communs (Federici, accumulation primitive)",
+      "url": "https://archive.org/advancedsearch.php?q=%28%22caliban+and+the+witch%22+OR+%22primitive+accumulation%22+OR+%22feminist+commons%22+OR+%22agrarian+feminism%22+OR+creator%3A%22federici%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30",
+      "type": "archive_org",
+      "orientation": "academique",
+      "count": 140
     },
     {
       "label": "Archive.org — théorie des communs (Ostrom, CPR, collective action)",
       "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%22ostrom%22+OR+creator%3A%22federici%22+OR+creator%3A%22bollier%22+OR+%22governing+the+commons%22+OR+%22common+pool+resource%22+OR+%22commoning%22%29+AND+mediatype%3Atexts+AND+language%3A%28eng+OR+fra%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30",
       "type": "archive_org",
       "orientation": "academique",
-      "count": 122
+      "count": 133
+    },
+    {
+      "label": "CRAS (Centre de Recherches sur les Alternatives Sociales)",
+      "url": "https://cras31.info/",
+      "type": "deep_html",
+      "orientation": "militant",
+      "count": 124
     },
     {
       "label": "Infokiosques.net — Paysannerie & ruralité",
@@ -185,13 +192,6 @@
       "type": "archive_org",
       "orientation": "academique",
       "count": 119
-    },
-    {
-      "label": "Archive.org — féminisme et communs (Federici, accumulation primitive)",
-      "url": "https://archive.org/advancedsearch.php?q=%28%22caliban+and+the+witch%22+OR+%22primitive+accumulation%22+OR+%22feminist+commons%22+OR+%22agrarian+feminism%22+OR+creator%3A%22federici%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30",
-      "type": "archive_org",
-      "orientation": "academique",
-      "count": 117
     },
     {
       "label": "FIAN International — publications (WP REST)",
@@ -219,7 +219,7 @@
       "url": "https://archive.org/advancedsearch.php?q=%22bienes+comunes%22+language%3Aspa+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
       "orientation": "militant",
-      "count": 40
+      "count": 42
     },
     {
       "label": "CrimethInc — zines",
@@ -573,12 +573,12 @@
     }
   ],
   "discovery": {
-    "candidats": 8928,
+    "candidats": 9175,
     "promus": 353,
-    "promus_a_qualifier": 9,
+    "promus_a_qualifier": 0,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
-    "rejetes": 132,
+    "rejetes": 141,
     "telechargement_impossible": 101,
     "deja_au_catalogue": 85
   }
