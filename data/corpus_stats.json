@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T12:06:38Z",
-  "total": 2624,
-  "total_docs": 2624,
-  "total_downloaded": 1651,
-  "total_published": 1151,
+  "generated_at": "2026-12-23T09:53:38Z",
+  "total": 2625,
+  "total_docs": 2625,
+  "total_downloaded": 1652,
+  "total_published": 1152,
   "by_lang": {
     "en": 1245,
     "fr": 440,
     "inconnu": 328,
-    "es": 313,
+    "es": 314,
     "pt": 232,
     "de": 48,
     "it": 8,
@@ -22,7 +22,7 @@
     "en": 1245,
     "fr": 440,
     "inconnu": 328,
-    "es": 313,
+    "es": 314,
     "pt": 232,
     "de": 48,
     "it": 8,
@@ -59,11 +59,11 @@
     "Infokiosques.net — Anticolonialismes": 14,
     "Portal OACA — Libros anarquistas (catégorie)": 14,
     "Archive.org — peasant movements": 11,
+    "European Shepherds Network — publications": 11,
     "Archive.org — subject:anarchism (texts)": 10,
     "Infokiosques.net — Écologie radicale": 10,
     "International Land Coalition — latest": 10,
     "Troisièmes Voix — éditions": 10,
-    "European Shepherds Network — publications": 10,
     "Infokiosques.net — nouveautés": 9,
     "Böll Stiftung — publications DE (deep crawl)": 9,
     "Infokiosques.net — index A": 8,
@@ -97,7 +97,7 @@
     "1990s": 15,
     "2000s": 182,
     "2010s": 550,
-    "2020s": 931,
+    "2020s": 932,
     "inconnu": 863
   },
   "by_score": {
@@ -109,12 +109,12 @@
     "5": 131,
     "6": 236,
     "7": 173,
-    "8": 425,
+    "8": 426,
     "9": 241,
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2463,
+    "autre": 2464,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -123,7 +123,7 @@
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1288,
+    "militant": 1289,
     "academique": 983,
     "institutionnel": 190,
     "non_renseigne": 163
@@ -303,7 +303,7 @@
       "url": "https://shepherdnet.eu/",
       "type": "deep_html",
       "orientation": "militant",
-      "count": 10
+      "count": 11
     },
     {
       "label": "Infokiosques.net — Écologie radicale",
@@ -573,9 +573,9 @@
     }
   ],
   "discovery": {
-    "candidats": 9175,
-    "promus": 353,
-    "promus_a_qualifier": 0,
+    "candidats": 9213,
+    "promus": 355,
+    "promus_a_qualifier": 2,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
     "rejetes": 141,
