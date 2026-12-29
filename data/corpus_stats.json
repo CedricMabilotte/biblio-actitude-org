@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T10:05:05Z",
-  "total": 2625,
-  "total_docs": 2625,
+  "generated_at": "2026-12-29T10:49:40Z",
+  "total": 2676,
+  "total_docs": 2676,
   "total_downloaded": 1652,
   "total_published": 1152,
   "by_lang": {
-    "en": 1245,
+    "en": 1267,
     "fr": 440,
-    "inconnu": 328,
+    "inconnu": 357,
     "es": 314,
     "pt": 232,
     "de": 48,
@@ -19,9 +19,9 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1245,
+    "en": 1267,
     "fr": 440,
-    "inconnu": 328,
+    "inconnu": 357,
     "es": 314,
     "pt": 232,
     "de": 48,
@@ -34,7 +34,7 @@
   },
   "by_source": {
     "La Vía Campesina — publications (WP REST)": 567,
-    "Archive.org — commons / enclosure / agrarian (strict)": 396,
+    "Archive.org — commons / enclosure / agrarian (strict)": 444,
     "MST Brésil — biblioteca (WP REST API)": 211,
     "Archive.org — féminisme et communs (Federici, accumulation primitive)": 140,
     "Archive.org — théorie des communs (Ostrom, CPR, collective action)": 133,
@@ -46,7 +46,7 @@
     "discovery_promoted": 72,
     "The Anarchist Library — OPDS (new releases)": 64,
     "Archive.org — bienes comunes espagnol (15M/communs)": 42,
-    "CrimethInc — zines": 33,
+    "CrimethInc — zines": 36,
     "Infokiosques.net — Squat (rapport à l'habiter)": 31,
     "HAL — paysannerie / agriculture vivrière": 30,
     "Böll Stiftung — Agriculture & Food (EN topic)": 26,
@@ -91,17 +91,17 @@
     "1790s": 1,
     "1920s": 1,
     "1950s": 19,
-    "1960s": 17,
+    "1960s": 19,
     "1970s": 18,
-    "1980s": 27,
-    "1990s": 15,
-    "2000s": 182,
-    "2010s": 550,
-    "2020s": 932,
-    "inconnu": 863
+    "1980s": 28,
+    "1990s": 17,
+    "2000s": 187,
+    "2010s": 551,
+    "2020s": 933,
+    "inconnu": 902
   },
   "by_score": {
-    "0": 741,
+    "0": 792,
     "1": 255,
     "2": 202,
     "3": 120,
@@ -114,7 +114,7 @@
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2464,
+    "autre": 2515,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -123,8 +123,8 @@
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1289,
-    "academique": 983,
+    "militant": 1292,
+    "academique": 1031,
     "institutionnel": 190,
     "non_renseigne": 163
   },
@@ -149,7 +149,7 @@
       "url": "https://archive.org/advancedsearch.php?q=%28subject%3A%22agrarian%22+OR+subject%3A%22peasant%22+OR+subject%3A%22land+reform%22+OR+subject%3A%22enclosure%22+OR+subject%3A%22commons%22%29+AND+language%3A%28eng+OR+fra+OR+spa%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
       "orientation": "academique",
-      "count": 396
+      "count": 444
     },
     {
       "label": "MST Brésil — biblioteca (WP REST API)",
@@ -226,7 +226,7 @@
       "url": "https://crimethinc.com/zines",
       "type": "deep_html",
       "orientation": "militant",
-      "count": 33
+      "count": 36
     },
     {
       "label": "Infokiosques.net — Squat (rapport à l'habiter)",
@@ -573,7 +573,7 @@
     }
   ],
   "discovery": {
-    "candidats": 9214,
+    "candidats": 9217,
     "promus": 356,
     "promus_a_qualifier": 3,
     "retenus_non_ingeres": 0,
