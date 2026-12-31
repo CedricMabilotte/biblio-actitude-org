@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T10:49:40Z",
-  "total": 2676,
-  "total_docs": 2676,
-  "total_downloaded": 1652,
-  "total_published": 1152,
+  "generated_at": "2026-12-31T10:36:53Z",
+  "total": 2684,
+  "total_docs": 2684,
+  "total_downloaded": 1660,
+  "total_published": 1160,
   "by_lang": {
-    "en": 1267,
-    "fr": 440,
+    "en": 1272,
+    "fr": 443,
     "inconnu": 357,
     "es": 314,
     "pt": 232,
@@ -19,8 +19,8 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1267,
-    "fr": 440,
+    "en": 1272,
+    "fr": 443,
     "inconnu": 357,
     "es": 314,
     "pt": 232,
@@ -33,7 +33,7 @@
     "tr": 1
   },
   "by_source": {
-    "La Vía Campesina — publications (WP REST)": 567,
+    "La Vía Campesina — publications (WP REST)": 573,
     "Archive.org — commons / enclosure / agrarian (strict)": 444,
     "MST Brésil — biblioteca (WP REST API)": 211,
     "Archive.org — féminisme et communs (Federici, accumulation primitive)": 140,
@@ -58,12 +58,12 @@
     "Archive.org — commons / enclosure": 16,
     "Infokiosques.net — Anticolonialismes": 14,
     "Portal OACA — Libros anarquistas (catégorie)": 14,
+    "Troisièmes Voix — éditions": 12,
     "Archive.org — peasant movements": 11,
     "European Shepherds Network — publications": 11,
     "Archive.org — subject:anarchism (texts)": 10,
     "Infokiosques.net — Écologie radicale": 10,
     "International Land Coalition — latest": 10,
-    "Troisièmes Voix — éditions": 10,
     "Infokiosques.net — nouveautés": 9,
     "Böll Stiftung — publications DE (deep crawl)": 9,
     "Infokiosques.net — index A": 8,
@@ -97,7 +97,7 @@
     "1990s": 17,
     "2000s": 187,
     "2010s": 551,
-    "2020s": 933,
+    "2020s": 941,
     "inconnu": 902
   },
   "by_score": {
@@ -109,12 +109,12 @@
     "5": 131,
     "6": 236,
     "7": 173,
-    "8": 426,
+    "8": 434,
     "9": 241,
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2515,
+    "autre": 2523,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -123,7 +123,7 @@
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1292,
+    "militant": 1300,
     "academique": 1031,
     "institutionnel": 190,
     "non_renseigne": 163
@@ -142,7 +142,7 @@
       "url": "https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf",
       "type": "wp_rest",
       "orientation": "militant",
-      "count": 567
+      "count": 573
     },
     {
       "label": "Archive.org — commons / enclosure / agrarian (strict)",
@@ -292,6 +292,13 @@
       "count": 14
     },
     {
+      "label": "Troisièmes Voix — éditions",
+      "url": "https://www.troisiemesvoix.org/fr",
+      "type": "deep_html",
+      "orientation": "militant",
+      "count": 12
+    },
+    {
       "label": "Archive.org — peasant movements",
       "url": "https://archive.org/advancedsearch.php?q=subject%3A%22peasant+movement%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
@@ -317,13 +324,6 @@
       "url": "https://www.landcoalition.org/en/latest/",
       "type": "deep_html",
       "orientation": "institutionnel",
-      "count": 10
-    },
-    {
-      "label": "Troisièmes Voix — éditions",
-      "url": "https://www.troisiemesvoix.org/fr",
-      "type": "deep_html",
-      "orientation": "militant",
       "count": 10
     },
     {
@@ -573,9 +573,9 @@
     }
   ],
   "discovery": {
-    "candidats": 9217,
-    "promus": 356,
-    "promus_a_qualifier": 3,
+    "candidats": 9277,
+    "promus": 357,
+    "promus_a_qualifier": 4,
     "retenus_non_ingeres": 0,
     "ingeres": 24,
     "rejetes": 141,

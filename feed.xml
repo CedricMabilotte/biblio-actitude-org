@@ -5,8 +5,22 @@
     <link>https://biblio.actitude.org/</link>
     <description>Veille documentaire : communs, terres, paysanneries</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:37:00 +0000</lastBuildDate>
     <atom:link href="https://biblio.actitude.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>version A6 à lire</title>
+      <link>https://biblio.actitude.org/fiches/d951d9ed.html</link>
+      <guid isPermaLink="true">https://biblio.actitude.org/fiches/d951d9ed.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:00 +0000</pubDate>
+      <category>Troisièmes Voix — éditions</category>
+    </item>
+    <item>
+      <title>FR_COP16-1</title>
+      <link>https://biblio.actitude.org/fiches/8a7c7e98.html</link>
+      <guid isPermaLink="true">https://biblio.actitude.org/fiches/8a7c7e98.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:00 +0000</pubDate>
+      <category>La Vía Campesina — publications (WP REST)</category>
+    </item>
     <item>
       <title>Conférence à l&apos;Académie des sciences d&apos;outre-mer `` La création de communs fonciers au Sénégal et en Côte d&apos;Ivoire, Étude de leur apparition et de leur légalisation &apos;&apos;</title>
       <link>https://biblio.actitude.org/fiches/77b347c2.html</link>
@@ -260,23 +274,6 @@ Le texte p</description>
       <pubDate>Tue, 01 Dec 2026 20:28:00 +0000</pubDate>
       <description>Ce document de position, daté de février 2026, est rédigé par le Groupe de travail sur la terre, les forêts, l&apos;eau et les territoires du Comité international de planification pour la souveraineté alimentaire (CIP). Intitulé « Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad », il prépare la participation des mouvements sociaux à la deuxième Conférence internationale sur la réforme agraire et le développement rural (CIRADR+20), convoquée par la Colombie avec l&apos;appui du Brésil à Carthagène du 24 au 28 février 2026. L&apos;extrait </description>
       <category>FIAN International — publications (WP REST)</category>
-    </item>
-    <item>
-      <title>Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution</title>
-      <link>https://biblio.actitude.org/fiches/374d33ef.html</link>
-      <guid isPermaLink="true">https://biblio.actitude.org/fiches/374d33ef.html</guid>
-      <pubDate>Tue, 01 Dec 2026 20:28:00 +0000</pubDate>
-      <description>Ce rapport de FIAN International et de Focus on the Global South, élaboré avec La Via Campesina, Galaxias-UNICAM SURI et MiradaRumiant dans le cadre du Comité international de planification pour la souveraineté alimentaire (CIP), relie trois phénomènes : l’accaparement des terres, l’explosion des inégalités de richesse et la financiarisation de la terre. Il vise la conférence CIRADR+20 (Colombie, février 2026).
-
-Le diagnostic est d’abord chiffré. Depuis la crise de 2008-2009, environ 65 millions d’hectares ont changé de mains dans des transactions transnationales et le prix des terres a doublé</description>
-      <category>FIAN International — publications (WP REST)</category>
-    </item>
-    <item>
-      <title>بيان تضامن مع السودان- مراجعة نهائية &amp;#8211; تايلند 2026</title>
-      <link>https://biblio.actitude.org/fiches/af51736b.html</link>
-      <guid isPermaLink="true">https://biblio.actitude.org/fiches/af51736b.html</guid>
-      <pubDate>Tue, 01 Dec 2026 20:28:00 +0000</pubDate>
-      <category>La Vía Campesina — publications (WP REST)</category>
     </item>
   </channel>
 </rss>
