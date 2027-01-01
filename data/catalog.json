@@ -8251,8 +8251,8 @@
      "downloaded": false
     }
    ],
-   "link_status": "unchecked",
-   "link_checked": "2026-12-17T09:26:17Z",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
    "summary": "Version suédoise de la brochure militante sur l'agriculture industrielle et le climat (« För klimaträttvisa — Krossa det industriella jordbruket »). Contenu identique aux versions françaises : dépossession des terres, souveraineté alimentaire, agroécologie. Document en suédois.",
    "citations": [
     "« Det industriella jordbrukssystemet fördriver småskaliga jordbrukare från deras mark. »"
@@ -16312,8 +16312,8 @@
      "downloaded": false
     }
    ],
-   "link_status": "unchecked",
-   "link_checked": "2026-12-06T01:28:59Z",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
    "download_status": "already_present",
    "enrichment": {
     "summary": "Ce texte constitue l'introduction historique de « 500 Years of Indigenous Resistance », chronique documentant 500 années de colonisation et de résistance autochtone dans les Amériques depuis 1492. Écrit par Gord Hill, artiste autochtone et ancien membre du journal révolutionnaire OH-TOH-KIN, il démonte les célébrations officielles du « 500e anniversaire de la Découverte » (1992) en les requalifiant comme célébration d'un holocauste. Le texte établit d'emblée un cadre politique : contre la narration coloniale présentant la colonisation comme mutuellement bénéfique, l'auteur affirme qu'il s'agit d'un processus systématique de génocide et de dépossession. À l'appui, il corrige les chiffres : contre les 10-15 millions d'Autochtones acceptés par l'historiographie dominante, les études démographiques récentes situent la population pré-colombienne entre 70 et 100 millions (10 millions en Amérique du Nord, 30 millions en Mésoamérique, 50-70 millions en Amérique du Sud). Malgré 500 années de colonisation génocidaire, environ 40 millions de personnes autochtones vivent toujours dans les Amériques, bien que privées de contrôle effectif sur leurs terres — en Guatemala, les Mayas composent 60,3 % de la population ; en Bolivie, plus de 70 %. Le texte brosse ensuite un tableau détaillé du monde pré-colombien : au nord, des peuples de chasseurs-pêcheurs et agriculteurs diversifiés (Inuits, Cree, Tlingit, Haudenosaunee, Lakota, Muskogee) organisés en sociétés sans classes et matrilinéales ; en Mésoamérique, des empires agricoles complexes (Aztèques, Mayas) avec villes, écriture, astronomie ; en Amérique du Sud, les empires inca, les nations amazoniennes. Cette archéologie du monde perdu sert un argument politique central : les Autochtones n'étaient pas des « sauvages » dépourvus d'organisation, mais des peuples complexes et organisés, dont on a volé les terres et dont on doit reconnaître les droits politiques et territoriaux inaliénables. Le texte évoque les luttes contemporaines (Lubicons, Mohawks) et mentionne l'insurrection zapatiste de 1994 comme précédent historique.",
@@ -16441,8 +16441,8 @@
      "downloaded": false
     }
    ],
-   "link_status": "unchecked",
-   "link_checked": "2026-12-06T01:28:59Z",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
    "download_status": "already_present",
    "enrichment": {
     "summary": "Cette brochure du collectif Survie traite de la lutte pour l'indépendance de la Kanaky Nouvelle-Calédonie, colonie française du Pacifique. Le document retrace l'histoire de la colonisation depuis 1853, marquée par l'accaparement des terres, les massacres et le cantonnement des populations kanak. La population a diminué de moitié entre 1853 et les années 1920, passant de 55 000 à 27 000 habitants. Il analyse les mécanismes contemporains de maintien du contrôle français : endettement auprès de l'État français, subventions massives (notamment pour le secteur du nickel), économie tournée vers l'exportation plutôt que l'autosuffisance, présence militaire et discriminations systémiques envers le peuple kanak. Le texte critique la stratégie française face aux référendums d'indépendance : plutôt que d'accepter le droit à l'autodétermination, l'État promeut une « association » intermédiaire inspirée de la Françafrique, tout en utilisant l'endettement comme levier de maintien du contrôle. La brochure expose l'absence de soutien politique en France à l'indépendance kanak (hormis le NPA) et le silence médiatique français sur la question coloniale, malgré une progression du vote « Oui » aux deux premiers référendums. Elle appelle à la mobilisation en France en faveur du droit à l'autodétermination du peuple kanak et à la décolonisation complète.",
@@ -46189,6 +46189,7 @@
    "link_status": "unchecked",
    "link_checked": "2026-12-13T17:10:26Z",
    "doc_date": "2025-04-19",
+   "archive_url": "http://web.archive.org/web/20250614145816/https://revista.fuv.edu.br/index.php/ribla/article/download/3091/2618",
    "has_cover": true
   },
   "88dfd6e3": {
@@ -163248,13 +163249,337 @@
    "link_status": "ok",
    "link_checked": "2026-12-31T10:29:20Z",
    "has_cover": false
+  },
+  "58ff33e7": {
+   "id": "58ff33e7",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_FR.pdf",
+   "filename": "Nyeleni_Newsletter_Num_66_FR.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-17",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "Nyeleni_Newsletter_Num_66_FR",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "726478c5": {
+   "id": "726478c5",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_ES.pdf",
+   "filename": "Nyeleni_Newsletter_Num_66_ES.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-17",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "Nyeleni_Newsletter_Num_66_ES",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "3a7f4afe": {
+   "id": "3a7f4afe",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_EN.pdf",
+   "filename": "Nyeleni_Newsletter_Num_66_EN.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-17",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "Nyeleni_Newsletter_Num_66_EN",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "b82c3ece": {
+   "id": "b82c3ece",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-FR-Dec13.pdf",
+   "filename": "PopularManual-FR-Dec13.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-14",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "PopularManual-FR-Dec13",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "648dfcc5": {
+   "id": "648dfcc5",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-ES-Dec13.pdf",
+   "filename": "PopularManual-ES-Dec13.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-14",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "PopularManual-ES-Dec13",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "e784a748": {
+   "id": "e784a748",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-EN-DEC13.pdf",
+   "filename": "PopularManual-EN-DEC13.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-14",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "PopularManual-EN-DEC13",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "8afd24f9": {
+   "id": "8afd24f9",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+   "filename": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-14",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "e30afba0": {
+   "id": "e30afba0",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+   "filename": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-11",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
+  },
+  "7a868cf6": {
+   "id": "7a868cf6",
+   "url": "https://www.fian.org/wp-content/uploads/2026/12/SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+   "filename": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+   "format": "pdf",
+   "source": "FIAN International — publications (WP REST)",
+   "first_seen": "2027-01-01_10-43",
+   "latest_run": "2027-01-01_10-43",
+   "collected_date": "2027-01-01_10-43",
+   "score_initial": 8,
+   "score_final": null,
+   "latest_score": 8,
+   "doc_type": "autre",
+   "recit_de_lutte": false,
+   "doc_date": "2026-12-11",
+   "lang": "en",
+   "editeur": "",
+   "doi": "",
+   "isbn": "",
+   "hal_id": "",
+   "versions": [],
+   "downloaded": false,
+   "saved_as": null,
+   "runs": [
+    {
+     "date": "2027-01-01_10-43",
+     "score": 8,
+     "link_text": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations",
+     "downloaded": false
+    }
+   ],
+   "download_status": "failed_network",
+   "link_status": "ok",
+   "link_checked": "2027-01-01T10:49:48Z",
+   "has_cover": false
   }
  },
  "meta": {
-  "last_updated": "2026-12-31T10:32:35+00:00",
-  "total_docs": 2684,
+  "last_updated": "2027-01-01T10:53:05+00:00",
+  "total_docs": 2693,
   "total_downloaded": 1660,
-  "total_published": 1089,
+  "total_published": 1098,
   "score_distribution": {
    "0": 1106,
    "1": 201,
@@ -163264,7 +163589,7 @@
    "5": 47,
    "6": 22,
    "7": 28,
-   "8": 872,
+   "8": 881,
    "9": 93,
    "10": 7
   },
@@ -163281,7 +163606,7 @@
    "9": 203,
    "10": 1
   },
-  "last_archive_run": "2026-12-31T10:32:35+00:00",
+  "last_archive_run": "2027-01-01T10:53:05+00:00",
   "archived_total": 1053
  }
 }

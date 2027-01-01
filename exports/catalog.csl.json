@@ -18925,5 +18925,152 @@
         ]
       ]
     }
+  },
+  {
+    "id": "58ff33e7",
+    "type": "document",
+    "title": "Nyeleni_Newsletter_Num_66_FR.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_FR.pdf",
+    "author": [
+      {
+        "literal": "Nyeleni"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "726478c5",
+    "type": "document",
+    "title": "Nyeleni_Newsletter_Num_66_ES.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_ES.pdf",
+    "author": [
+      {
+        "literal": "Nyeleni"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "3a7f4afe",
+    "type": "document",
+    "title": "Nyeleni_Newsletter_Num_66_EN.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/Nyeleni_Newsletter_Num_66_EN.pdf",
+    "author": [
+      {
+        "literal": "Nyeleni"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "b82c3ece",
+    "type": "document",
+    "title": "PopularManual-FR-Dec13.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-FR-Dec13.pdf",
+    "author": [
+      {
+        "literal": "Popular"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "648dfcc5",
+    "type": "document",
+    "title": "PopularManual-ES-Dec13.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-ES-Dec13.pdf",
+    "author": [
+      {
+        "literal": "Popular"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e784a748",
+    "type": "document",
+    "title": "PopularManual-EN-DEC13.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/PopularManual-EN-DEC13.pdf",
+    "author": [
+      {
+        "literal": "Popular"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "8afd24f9",
+    "type": "document",
+    "title": "ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/ENG_Monitoring-the-Right-to-Food-in-Crisis-Situations_01-12.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "e30afba0",
+    "type": "document",
+    "title": "FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/FRA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "7a868cf6",
+    "type": "document",
+    "title": "SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/12/SPA_Monitoring-the-Right-to-Food-in-Crisis-Situations.pdf",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
   }
 ]

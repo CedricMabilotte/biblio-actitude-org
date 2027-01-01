@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T10:36:53Z",
-  "total": 2684,
-  "total_docs": 2684,
+  "generated_at": "2027-01-01T10:56:41Z",
+  "total": 2693,
+  "total_docs": 2693,
   "total_downloaded": 1660,
-  "total_published": 1160,
+  "total_published": 1169,
   "by_lang": {
-    "en": 1272,
+    "en": 1281,
     "fr": 443,
     "inconnu": 357,
     "es": 314,
@@ -19,7 +19,7 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1272,
+    "en": 1281,
     "fr": 443,
     "inconnu": 357,
     "es": 314,
@@ -41,7 +41,7 @@
     "CRAS (Centre de Recherches sur les Alternatives Sociales)": 124,
     "Infokiosques.net — Paysannerie & ruralité": 121,
     "Archive.org — community land trusts & housing commons": 119,
-    "FIAN International — publications (WP REST)": 103,
+    "FIAN International — publications (WP REST)": 112,
     "CLACSO Libros (acceso abierto)": 99,
     "discovery_promoted": 72,
     "The Anarchist Library — OPDS (new releases)": 64,
@@ -97,7 +97,7 @@
     "1990s": 17,
     "2000s": 187,
     "2010s": 551,
-    "2020s": 941,
+    "2020s": 950,
     "inconnu": 902
   },
   "by_score": {
@@ -109,12 +109,12 @@
     "5": 131,
     "6": 236,
     "7": 173,
-    "8": 434,
+    "8": 443,
     "9": 241,
     "10": 5
   },
   "by_doc_type": {
-    "autre": 2523,
+    "autre": 2532,
     "non_classe": 128,
     "rapport": 14,
     "essai": 14,
@@ -125,7 +125,7 @@
   "by_orientation": {
     "militant": 1300,
     "academique": 1031,
-    "institutionnel": 190,
+    "institutionnel": 199,
     "non_renseigne": 163
   },
   "blind_spots": [
@@ -198,7 +198,7 @@
       "url": "https://www.fian.org/wp-json/wp/v2/media?mime_type=application/pdf",
       "type": "wp_rest",
       "orientation": "institutionnel",
-      "count": 103
+      "count": 112
     },
     {
       "label": "CLACSO Libros (acceso abierto)",
@@ -573,7 +573,7 @@
     }
   ],
   "discovery": {
-    "candidats": 9277,
+    "candidats": 9301,
     "promus": 357,
     "promus_a_qualifier": 4,
     "retenus_non_ingeres": 0,
